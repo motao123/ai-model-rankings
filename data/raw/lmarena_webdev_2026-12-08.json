@@ -1,0 +1,1664 @@
+{
+ "source_id": "lmarena_webdev",
+ "board": "Code Arena / WebDev 榜（真人盲测）",
+ "metric": "Arena Score",
+ "kind": "human_preference",
+ "source_url": "https://lmarena.ai/leaderboard",
+ "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+ "license": "CC-BY-4.0",
+ "fetched_at": "2026-12-08T09:28:14Z",
+ "publish_date": "2026-12-04",
+ "channel": "hf-datasets-server",
+ "rows": [
+  {
+   "model": "Claude Opus 5.5 (Max)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1817.940342849074,
+   "votes": 5737,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 1
+  },
+  {
+   "model": "Claude Fable 5.2 (xHigh)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1817.9389682248407,
+   "votes": 2712,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 2
+  },
+  {
+   "model": "Claude Sonnet 5.5 (xHigh)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1772.234431227641,
+   "votes": 7715,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 3
+  },
+  {
+   "model": "GPT-6.2 Astra (Max)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1771.2834951583495,
+   "votes": 3167,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 4
+  },
+  {
+   "model": "GPT-6 Astra (Max)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1763.2349642269974,
+   "votes": 10294,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 5
+  },
+  {
+   "model": "Gemini 4 Carbon (High)",
+   "organization": "google",
+   "license": "Proprietary",
+   "score": 1759.2438250884288,
+   "votes": 3931,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 6
+  },
+  {
+   "model": "Gemini 4 Neon (xHigh)",
+   "organization": "google",
+   "license": "Proprietary",
+   "score": 1758.5702777638512,
+   "votes": 3678,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 7
+  },
+  {
+   "model": "GPT-6.2 Sol (Max)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1752.3408974467948,
+   "votes": 3230,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 8
+  },
+  {
+   "model": "Qwen4-Max (xHigh)",
+   "organization": "alibaba",
+   "license": "Proprietary",
+   "score": 1748.8681638982039,
+   "votes": 2002,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 9
+  },
+  {
+   "model": "GPT-6.1 Sol (Max)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1747.0169066231879,
+   "votes": 7341,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 10
+  },
+  {
+   "model": "Claude Fable 5.1 (Max)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1742.0267423991072,
+   "votes": 11391,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 11
+  },
+  {
+   "model": "Muse Wonder Full (Max)",
+   "organization": "meta",
+   "license": "Proprietary",
+   "score": 1723.5051111474654,
+   "votes": 2019,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 12
+  },
+  {
+   "model": "Claude Sonnet 5.5 (High)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1713.2429332021857,
+   "votes": 9812,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 13
+  },
+  {
+   "model": "Gemini 4 Hydrogen (xHigh)",
+   "organization": "google",
+   "license": "Proprietary",
+   "score": 1700.6881890951054,
+   "votes": 3358,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 14
+  },
+  {
+   "model": "Claude Opus 5 (Max)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1691.5927042066087,
+   "votes": 19298,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 15
+  },
+  {
+   "model": "GLM-5.4 (Max)",
+   "organization": "zai",
+   "license": "Proprietary",
+   "score": 1691.0736812614782,
+   "votes": 1601,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 16
+  },
+  {
+   "model": "GPT-6.1 Terra (Max)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1690.5022389955639,
+   "votes": 6282,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 17
+  },
+  {
+   "model": "Gemini 4 Argon (High)",
+   "organization": "google",
+   "license": "Proprietary",
+   "score": 1680.7665188130677,
+   "votes": 7076,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 18
+  },
+  {
+   "model": "Kimi K3.1 Pro (Max)",
+   "organization": "moonshot",
+   "license": "Kimi K3.1 Pro License",
+   "score": 1680.724888532527,
+   "votes": 6921,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 19
+  },
+  {
+   "model": "GPT-6 Sol (Max)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1673.9778136828336,
+   "votes": 9279,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 20
+  },
+  {
+   "model": "Qwen3.8-Max",
+   "organization": "alibaba",
+   "license": "Proprietary",
+   "score": 1670.5098732454398,
+   "votes": 3334,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 21
+  },
+  {
+   "model": "Qwen3.8-Max (0902)",
+   "organization": "alibaba",
+   "license": "Proprietary",
+   "score": 1669.9674544349468,
+   "votes": 28489,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 22
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash-20261017 (Max)",
+   "organization": "deepseek",
+   "license": "MIT",
+   "score": 1660.3741325617311,
+   "votes": 21418,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 23
+  },
+  {
+   "model": "Kimi K3 (Max)",
+   "organization": "moonshot",
+   "license": "Kimi K3 license",
+   "score": 1659.6744945134697,
+   "votes": 24131,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 24
+  },
+  {
+   "model": "Hy4",
+   "organization": "tencent",
+   "license": "Proprietary",
+   "score": 1656.9690787799873,
+   "votes": 5012,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 25
+  },
+  {
+   "model": "Claude Opus 5 (High)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1656.3669198856833,
+   "votes": 26544,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 26
+  },
+  {
+   "model": "Muse Spark 1.3 (Max)",
+   "organization": "meta",
+   "license": "Proprietary",
+   "score": 1651.1606306963981,
+   "votes": 14450,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 27
+  },
+  {
+   "model": "Muse Wonder (Max)",
+   "organization": "meta",
+   "license": "Proprietary",
+   "score": 1644.4932796105154,
+   "votes": 7659,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 28
+  },
+  {
+   "model": "Grok 4.7 (xHigh)",
+   "organization": "xai",
+   "license": "Proprietary",
+   "score": 1640.6648844412812,
+   "votes": 10240,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 29
+  },
+  {
+   "model": "Inkling 2 Small",
+   "organization": "thinky",
+   "license": "Apache 2.0",
+   "score": 1639.9104087245373,
+   "votes": 1231,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 30
+  },
+  {
+   "model": "MiMo-V2.6-Flash",
+   "organization": "xiaomi",
+   "license": "MIT",
+   "score": 1637.7349957172219,
+   "votes": 10979,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 31
+  },
+  {
+   "model": "Hy4 preview",
+   "organization": "tencent",
+   "license": "Apache 2.0",
+   "score": 1631.280337433021,
+   "votes": 4523,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 32
+  },
+  {
+   "model": "Qwen3.8-Flash-Next",
+   "organization": "alibaba",
+   "license": "qwen-community-1.0",
+   "score": 1625.1668119630194,
+   "votes": 13404,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 33
+  },
+  {
+   "model": "Claude Fable 5 (High)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1624.9090924671773,
+   "votes": 16711,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 34
+  },
+  {
+   "model": "MiMo-V2.6-Pro",
+   "organization": "xiaomi",
+   "license": "MIT",
+   "score": 1624.3816149027216,
+   "votes": 11403,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 35
+  },
+  {
+   "model": "GLM-5.3 (Max)",
+   "organization": "zai",
+   "license": "MIT",
+   "score": 1622.5127481389704,
+   "votes": 14735,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 36
+  },
+  {
+   "model": "Muse Spark 1.3 (xHigh)",
+   "organization": "meta",
+   "license": "Proprietary",
+   "score": 1619.4166487106386,
+   "votes": 13972,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 37
+  },
+  {
+   "model": "Grok 4.6 (High)",
+   "organization": "xai",
+   "license": "Proprietary",
+   "score": 1618.6571785048804,
+   "votes": 12002,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 38
+  },
+  {
+   "model": "Ergo",
+   "organization": "amazon",
+   "license": "Amazon Ergo Open-Weights License",
+   "score": 1617.1002496200867,
+   "votes": 1152,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 39
+  },
+  {
+   "model": "GPT-5.6 Sol (xHigh, Codex Harness)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1615.7892077784936,
+   "votes": 18615,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 40
+  },
+  {
+   "model": "Ernie 5.5 Flash Preview",
+   "organization": "baidu",
+   "license": "Apache 2.0",
+   "score": 1612.9653762837565,
+   "votes": 1374,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 41
+  },
+  {
+   "model": "GLM-5.3-Flash",
+   "organization": "zai",
+   "license": "MIT",
+   "score": 1612.5372415542288,
+   "votes": 25761,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 42
+  },
+  {
+   "model": "GLM-5.2 (Max)",
+   "organization": "zai",
+   "license": "MIT",
+   "score": 1607.6968776759372,
+   "votes": 17693,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 43
+  },
+  {
+   "model": "U2 Flash",
+   "organization": "unisound",
+   "license": "Proprietary",
+   "score": 1605.9814291354855,
+   "votes": 1472,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 44
+  },
+  {
+   "model": "Claude Haiku 5.5 (High)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1593.4084520772744,
+   "votes": 10052,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 45
+  },
+  {
+   "model": "Qwen3.8-27B",
+   "organization": "alibaba",
+   "license": "Apache 2.0",
+   "score": 1590.1119837818942,
+   "votes": 23233,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 46
+  },
+  {
+   "model": "Gemini 3.7 Flash (High)",
+   "organization": "google",
+   "license": "Proprietary",
+   "score": 1588.5061503058664,
+   "votes": 14364,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 47
+  },
+  {
+   "model": "Muse Ember (Max)",
+   "organization": "meta",
+   "license": "Proprietary",
+   "score": 1584.4624300141845,
+   "votes": 8816,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 48
+  },
+  {
+   "model": "MiniMax-M3.1-Flash",
+   "organization": "minimax",
+   "license": "MiniMax Community License",
+   "score": 1584.4390759123576,
+   "votes": 6981,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 49
+  },
+  {
+   "model": "Gemini 3.8 Flash (High)",
+   "organization": "google",
+   "license": "Proprietary",
+   "score": 1584.1222880027071,
+   "votes": 16189,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 50
+  },
+  {
+   "model": "DeepSeek-V4-Flash (High)",
+   "organization": "deepseek",
+   "license": "MIT",
+   "score": 1582.130160333948,
+   "votes": 4777,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 51
+  },
+  {
+   "model": "DeepSeek-V4-Pro (High, 20260813)",
+   "organization": "deepseek",
+   "license": "MIT",
+   "score": 1581.2357311301498,
+   "votes": 4570,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 52
+  },
+  {
+   "model": "GPT-6 Luna (Max)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1577.6189449470212,
+   "votes": 33725,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 53
+  },
+  {
+   "model": "Step 5 Preview (High)",
+   "organization": "stepfun",
+   "license": "Proprietary",
+   "score": 1571.6368270540852,
+   "votes": 8962,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 54
+  },
+  {
+   "model": "Mistral Large 4",
+   "organization": "mistral",
+   "license": "Modified MIT",
+   "score": 1569.9118636147077,
+   "votes": 3727,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 55
+  },
+  {
+   "model": "Qwen4-35B-A3B",
+   "organization": "alibaba",
+   "license": "Apache 2.0",
+   "score": 1563.213908395845,
+   "votes": 1017,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 56
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "organization": "thinky",
+   "license": "Apache 2.0",
+   "score": 1560.0104425573486,
+   "votes": 2261,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 57
+  },
+  {
+   "model": "Claude Opus 4.7 (High)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1557.4623345348323,
+   "votes": 17423,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 58
+  },
+  {
+   "model": "Claude Opus 4.7",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1555.5148839192802,
+   "votes": 17764,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 59
+  },
+  {
+   "model": "Claude Opus 4.8 (High)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1555.3331164066612,
+   "votes": 17801,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 60
+  },
+  {
+   "model": "Grok 4.5",
+   "organization": "xai",
+   "license": "Proprietary",
+   "score": 1552.27173205916,
+   "votes": 10667,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 61
+  },
+  {
+   "model": "Claude Opus 4.6 (High)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1546.52710258169,
+   "votes": 18914,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 62
+  },
+  {
+   "model": "Muse Spark 1.1",
+   "organization": "meta",
+   "license": "Proprietary",
+   "score": 1541.607712613616,
+   "votes": 7750,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 63
+  },
+  {
+   "model": "Claude Sonnet 5 (High)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1539.7386865398717,
+   "votes": 16554,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 64
+  },
+  {
+   "model": "Gemini 3.6 Flash (High)",
+   "organization": "google",
+   "license": "Proprietary",
+   "score": 1537.7995914585958,
+   "votes": 8414,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 65
+  },
+  {
+   "model": "Claude Opus 4.6",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1536.6995063892032,
+   "votes": 20201,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 66
+  },
+  {
+   "model": "Claude Opus 4.8",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1536.364309994763,
+   "votes": 16760,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 67
+  },
+  {
+   "model": "Muse Spark 1.2 (xHigh)",
+   "organization": "meta",
+   "license": "Proprietary",
+   "score": 1533.429332322708,
+   "votes": 2094,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 68
+  },
+  {
+   "model": "Claude Sonnet 4.6",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1522.1866955110281,
+   "votes": 22388,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 69
+  },
+  {
+   "model": "Muse Spark Open (Max)",
+   "organization": "meta",
+   "license": "muse-model-license",
+   "score": 1522.0997378439424,
+   "votes": 2181,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 70
+  },
+  {
+   "model": "GPT-5.6 Terra (xHigh, Codex Harness)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1520.4270720735176,
+   "votes": 15221,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 71
+  },
+  {
+   "model": "GPT-5.6 Luna (xHigh, Codex Harness)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1519.5354483598985,
+   "votes": 12048,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 72
+  },
+  {
+   "model": "Seed2.1 Pro Preview",
+   "organization": "bytedance",
+   "license": "Proprietary",
+   "score": 1517.6262458785482,
+   "votes": 19339,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 73
+  },
+  {
+   "model": "Qwen3.7-Max (20260517)",
+   "organization": "alibaba",
+   "license": "Proprietary",
+   "score": 1515.7265525609214,
+   "votes": 8676,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 74
+  },
+  {
+   "model": "GPT-5.5 (xHigh, Codex Harness)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1512.3601742294843,
+   "votes": 15218,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 75
+  },
+  {
+   "model": "Kimi K2.6",
+   "organization": "moonshot",
+   "license": "Modified MIT",
+   "score": 1509.0302216887671,
+   "votes": 9954,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 76
+  },
+  {
+   "model": "GLM-5.1",
+   "organization": "zai",
+   "license": "MIT",
+   "score": 1508.1444373147033,
+   "votes": 10441,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 77
+  },
+  {
+   "model": "Hy3",
+   "organization": "tencent",
+   "license": "Apache 2.0",
+   "score": 1507.59429707863,
+   "votes": 7868,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 78
+  },
+  {
+   "model": "Gemini 3.5 Flash (High)",
+   "organization": "google",
+   "license": "Proprietary",
+   "score": 1499.7240590002361,
+   "votes": 9067,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 79
+  },
+  {
+   "model": "Claude Opus 4.5 (High, 32K, 20251101)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1493.4891904798492,
+   "votes": 10943,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 80
+  },
+  {
+   "model": "Gemini 3.5 Flash (Medium)",
+   "organization": "google",
+   "license": "Proprietary",
+   "score": 1490.603580209097,
+   "votes": 11776,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 81
+  },
+  {
+   "model": "GPT-5.5 (High, Codex Harness)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1486.7551568528886,
+   "votes": 17458,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 82
+  },
+  {
+   "model": "Spark-X2.6",
+   "organization": "synlan",
+   "license": "Proprietary",
+   "score": 1486.5864325392884,
+   "votes": 1168,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 83
+  },
+  {
+   "model": "MiniMax-M3",
+   "organization": "minimax",
+   "license": "MiniMax Community License",
+   "score": 1483.9247275847174,
+   "votes": 20785,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 84
+  },
+  {
+   "model": "Qwen3.6-Max-Preview",
+   "organization": "alibaba",
+   "license": "Proprietary",
+   "score": 1481.714097551584,
+   "votes": 2666,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 85
+  },
+  {
+   "model": "MiMo-V2.5-Pro",
+   "organization": "xiaomi",
+   "license": "MIT",
+   "score": 1479.1952237370933,
+   "votes": 21823,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 86
+  },
+  {
+   "model": "Kimi K2.7 Code",
+   "organization": "moonshot",
+   "license": "Modified MIT",
+   "score": 1474.8223674800834,
+   "votes": 4834,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 87
+  },
+  {
+   "model": "Claude Opus 4.5 (20251101)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1468.7190562983885,
+   "votes": 13304,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 88
+  },
+  {
+   "model": "DeepSeek-V4-Pro Preview (High)",
+   "organization": "deepseek",
+   "license": "MIT",
+   "score": 1463.705734000218,
+   "votes": 12861,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 89
+  },
+  {
+   "model": "Qwen3.6-Plus",
+   "organization": "alibaba",
+   "license": "Proprietary",
+   "score": 1462.077892086837,
+   "votes": 18148,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 90
+  },
+  {
+   "model": "GPT-5.4 (High, Codex Harness)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1461.6327196218099,
+   "votes": 1335,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 91
+  },
+  {
+   "model": "GPT-5.5 (Codex Harness)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1455.461232936691,
+   "votes": 15443,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 92
+  },
+  {
+   "model": "DeepSeek-V4-Pro",
+   "organization": "deepseek",
+   "license": "MIT",
+   "score": 1448.6741993671722,
+   "votes": 13657,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 93
+  },
+  {
+   "model": "Gemini 3.1 Pro Preview",
+   "organization": "google",
+   "license": "Proprietary",
+   "score": 1446.6706385441619,
+   "votes": 23680,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 94
+  },
+  {
+   "model": "GPT-5.4 (Medium, Codex Harness)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1442.1442288581125,
+   "votes": 1360,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 95
+  },
+  {
+   "model": "Gemini 3 Pro",
+   "organization": "google",
+   "license": "Proprietary",
+   "score": 1441.2378624375497,
+   "votes": 13936,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 96
+  },
+  {
+   "model": "Gemini 3 Flash",
+   "organization": "google",
+   "license": "Proprietary",
+   "score": 1440.2499178038502,
+   "votes": 10781,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 97
+  },
+  {
+   "model": "MiMo-V2.5",
+   "organization": "xiaomi",
+   "license": "MIT",
+   "score": 1438.0196142040254,
+   "votes": 14499,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 98
+  },
+  {
+   "model": "Beam 1.0 501B A23B",
+   "organization": "reflection",
+   "license": "Apache 2.0",
+   "score": 1437.1890629271984,
+   "votes": 2449,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 99
+  },
+  {
+   "model": "Kimi K2.5 (Thinking)",
+   "organization": "moonshot",
+   "license": "Modified MIT",
+   "score": 1436.5357096049788,
+   "votes": 19698,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 100
+  },
+  {
+   "model": "GLM-4.7",
+   "organization": "zai",
+   "license": "MIT",
+   "score": 1435.8225434034193,
+   "votes": 3980,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 101
+  },
+  {
+   "model": "GLM-5",
+   "organization": "zai",
+   "license": "MIT",
+   "score": 1435.034124911459,
+   "votes": 7410,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 102
+  },
+  {
+   "model": "MiMo-V2-Pro",
+   "organization": "xiaomi",
+   "license": "Proprietary",
+   "score": 1434.6934076511288,
+   "votes": 7152,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 103
+  },
+  {
+   "model": "Gemini 3.5 Flash-Lite",
+   "organization": "google",
+   "license": "Proprietary",
+   "score": 1434.366943862521,
+   "votes": 229,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 104
+  },
+  {
+   "model": "DeepSeek-V4-Flash Preview (High)",
+   "organization": "deepseek",
+   "license": "MIT",
+   "score": 1431.04767152344,
+   "votes": 9907,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 105
+  },
+  {
+   "model": "GPT-5.2",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1419.0428374661265,
+   "votes": 1074,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 106
+  },
+  {
+   "model": "GPT-5 (Medium)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1417.440883841256,
+   "votes": 3073,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 107
+  },
+  {
+   "model": "Inkling",
+   "organization": "thinky",
+   "license": "Apache 2.0",
+   "score": 1414.1964006748349,
+   "votes": 16947,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 108
+  },
+  {
+   "model": "Inkling-Small",
+   "organization": "thinky",
+   "license": "Apache 2.0",
+   "score": 1407.8130329414585,
+   "votes": 5147,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 109
+  },
+  {
+   "model": "GPT-5.3-Codex (Codex Harness)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1406.1867532321207,
+   "votes": 2632,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 110
+  },
+  {
+   "model": "Kimi K2.5 (Instant)",
+   "organization": "moonshot",
+   "license": "Modified MIT",
+   "score": 1405.1555712986906,
+   "votes": 3236,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 111
+  },
+  {
+   "model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
+   "organization": "nvidia",
+   "license": "OpenMDW-1.1",
+   "score": 1402.2412752201844,
+   "votes": 7269,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 112
+  },
+  {
+   "model": "Qwen3.5-397B-A17B",
+   "organization": "alibaba",
+   "license": "Apache 2.0",
+   "score": 1400.1758808719535,
+   "votes": 20707,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 113
+  },
+  {
+   "model": "GPT-5.4",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1399.0476918355641,
+   "votes": 4583,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 114
+  },
+  {
+   "model": "MiniMax-M2.7",
+   "organization": "minimax",
+   "license": "Modified MIT",
+   "score": 1398.3819312273786,
+   "votes": 15610,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 115
+  },
+  {
+   "model": "GPT-5.4 mini (High)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1398.1022611893864,
+   "votes": 11710,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 116
+  },
+  {
+   "model": "GPT-5.1 (Medium)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1397.2442918218842,
+   "votes": 4874,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 117
+  },
+  {
+   "model": "Claude Sonnet 4.5 (High, 32K, 20250929)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1393.8257864451803,
+   "votes": 13138,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 118
+  },
+  {
+   "model": "Claude Opus 4.1 (20250805)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1390.4860859309813,
+   "votes": 6874,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 119
+  },
+  {
+   "model": "MiniMax-M2.5",
+   "organization": "minimax",
+   "license": "Modified MIT",
+   "score": 1386.0101351670203,
+   "votes": 7572,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 120
+  },
+  {
+   "model": "Claude Sonnet 4.5 (20250929)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1384.750919867814,
+   "votes": 15597,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 121
+  },
+  {
+   "model": "Gemini 3 Flash (Minimal)",
+   "organization": "google",
+   "license": "Proprietary",
+   "score": 1384.5474413462375,
+   "votes": 21832,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 122
+  },
+  {
+   "model": "MiniMax-M2.1 Preview",
+   "organization": "minimax",
+   "license": "MIT",
+   "score": 1383.9763647445907,
+   "votes": 7588,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 123
+  },
+  {
+   "model": "Grok 4.20 Beta (Reasoning, 0309)",
+   "organization": "xai",
+   "license": "Proprietary",
+   "score": 1376.5411481855826,
+   "votes": 15165,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 124
+  },
+  {
+   "model": "Gemma 4 31B",
+   "organization": "google",
+   "license": "Apache 2.0",
+   "score": 1371.0475880143117,
+   "votes": 16417,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 125
+  },
+  {
+   "model": "GPT-5.3-Codex (Codex Harness)",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1370.9182455537743,
+   "votes": 3627,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 126
+  },
+  {
+   "model": "Solar Pro 4",
+   "organization": "upstage",
+   "license": "Proprietary",
+   "score": 1369.098914244456,
+   "votes": 4440,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 127
+  },
+  {
+   "model": "DeepSeek-V3.2 (Thinking)",
+   "organization": "deepseek",
+   "license": "MIT",
+   "score": 1362.436986938917,
+   "votes": 6858,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 128
+  },
+  {
+   "model": "Qwen3.5-122B-A10B",
+   "organization": "alibaba",
+   "license": "Apache 2.0",
+   "score": 1360.3961082621354,
+   "votes": 8171,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 129
+  },
+  {
+   "model": "Hy3 preview",
+   "organization": "tencent",
+   "license": "tencent-hunyuan-community",
+   "score": 1358.5076392128599,
+   "votes": 1421,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 130
+  },
+  {
+   "model": "Gemma 4 26B A4B",
+   "organization": "google",
+   "license": "Apache 2.0",
+   "score": 1357.8359741027994,
+   "votes": 1484,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 131
+  },
+  {
+   "model": "Grok 4.3",
+   "organization": "xai",
+   "license": "Proprietary",
+   "score": 1357.5338667562692,
+   "votes": 14570,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 132
+  },
+  {
+   "model": "Qwen3.5-27B",
+   "organization": "alibaba",
+   "license": "Apache 2.0",
+   "score": 1357.3507026772886,
+   "votes": 7712,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 133
+  },
+  {
+   "model": "Muse Glimmer",
+   "organization": "meta",
+   "license": "Apache-2.0",
+   "score": 1352.6016642451214,
+   "votes": 1609,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 134
+  },
+  {
+   "model": "Laguna M.1",
+   "organization": "poolside",
+   "license": "Apache 2.0",
+   "score": 1350.5689934485854,
+   "votes": 5249,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 135
+  },
+  {
+   "model": "GPT-5.1",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1342.2501447055358,
+   "votes": 10615,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 136
+  },
+  {
+   "model": "GLM-4.6",
+   "organization": "zai",
+   "license": "MIT",
+   "score": 1341.9872471455997,
+   "votes": 6712,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 137
+  },
+  {
+   "model": "GPT-5.2-Codex",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1338.9504142911182,
+   "votes": 6657,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 138
+  },
+  {
+   "model": "GPT-5.1-Codex",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1338.2630619119882,
+   "votes": 4959,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 139
+  },
+  {
+   "model": "MiMo-V2-Flash (Non-Thinking)",
+   "organization": "xiaomi",
+   "license": "MIT",
+   "score": 1331.3257150431136,
+   "votes": 5628,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 140
+  },
+  {
+   "model": "Claude Haiku 4.5 (20251001)",
+   "organization": "anthropic",
+   "license": "Proprietary",
+   "score": 1329.926928885638,
+   "votes": 28598,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 141
+  },
+  {
+   "model": "DeepSeek-V3.2",
+   "organization": "deepseek",
+   "license": "MIT",
+   "score": 1325.4598698716954,
+   "votes": 9300,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 142
+  },
+  {
+   "model": "Kimi K2 Thinking Turbo",
+   "organization": "moonshot",
+   "license": "Modified MIT",
+   "score": 1321.7841282999407,
+   "votes": 12976,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 143
+  },
+  {
+   "model": "Laguna XS.2",
+   "organization": "poolside",
+   "license": "Apache 2.0",
+   "score": 1303.0228551337586,
+   "votes": 4111,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 144
+  },
+  {
+   "model": "MiniMax-M2",
+   "organization": "minimax",
+   "license": "Apache 2.0",
+   "score": 1298.843742468861,
+   "votes": 6648,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 145
+  },
+  {
+   "model": "MiMo-V2-Flash (Thinking)",
+   "organization": "xiaomi",
+   "license": "MIT",
+   "score": 1290.8166532715984,
+   "votes": 1665,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 146
+  },
+  {
+   "model": "Qwen3-Coder-480B-A35B-Instruct",
+   "organization": "alibaba",
+   "license": "Apache 2.0",
+   "score": 1274.655001943062,
+   "votes": 12614,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 147
+  },
+  {
+   "model": "DeepSeek-V3.2-Exp",
+   "organization": "deepseek",
+   "license": "MIT",
+   "score": 1271.7026447707574,
+   "votes": 3935,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 148
+  },
+  {
+   "model": "Mistral Medium 3.5",
+   "organization": "mistral",
+   "license": "Modified MIT",
+   "score": 1262.9465939779084,
+   "votes": 2262,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 149
+  },
+  {
+   "model": "KAT-Coder-Pro V1",
+   "organization": "kwaikat",
+   "license": "Proprietary",
+   "score": 1256.950539847268,
+   "votes": 1495,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 150
+  },
+  {
+   "model": "Gemini 3.1 Flash-Lite Preview",
+   "organization": "google",
+   "license": "Proprietary",
+   "score": 1255.8471768115837,
+   "votes": 14160,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 151
+  },
+  {
+   "model": "Qwen3.5-35B-A3B",
+   "organization": "alibaba",
+   "license": "Apache 2.0",
+   "score": 1253.3724374727417,
+   "votes": 1610,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 152
+  },
+  {
+   "model": "GPT-5.1-Codex-Mini",
+   "organization": "openai",
+   "license": "Proprietary",
+   "score": 1243.8329290845995,
+   "votes": 1134,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 153
+  },
+  {
+   "model": "Qwen3.5-Flash",
+   "organization": "alibaba",
+   "license": "Proprietary",
+   "score": 1243.1301679175785,
+   "votes": 1322,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 154
+  },
+  {
+   "model": "Grok 4.1 Fast (Reasoning)",
+   "organization": "xai",
+   "license": "Proprietary",
+   "score": 1241.62235963996,
+   "votes": 5446,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 155
+  },
+  {
+   "model": "Trinity Large Thinking",
+   "organization": "arcee-ai",
+   "license": "Apache 2.0",
+   "score": 1237.3605984538071,
+   "votes": 1343,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 156
+  },
+  {
+   "model": "Mistral Large 3",
+   "organization": "mistral",
+   "license": "Apache 2.0",
+   "score": 1232.9606712895206,
+   "votes": 821,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 157
+  },
+  {
+   "model": "Gemini 2.5 Pro",
+   "organization": "google",
+   "license": "Proprietary",
+   "score": 1226.6774451835145,
+   "votes": 2704,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 158
+  },
+  {
+   "model": "Grok 4.1 (Thinking)",
+   "organization": "xai",
+   "license": "Proprietary",
+   "score": 1215.945819064867,
+   "votes": 955,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 159
+  },
+  {
+   "model": "Devstral 2",
+   "organization": "mistral",
+   "license": "Modified MIT",
+   "score": 1195.232223258602,
+   "votes": 1175,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 160
+  },
+  {
+   "model": "Granite 4.1 8B",
+   "organization": "ibm",
+   "license": "Apache 2.0",
+   "score": 1193.7622116603293,
+   "votes": 1742,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 161
+  },
+  {
+   "model": "Mercury 2",
+   "organization": "inception-ai",
+   "license": "Proprietary",
+   "score": 1169.827091078274,
+   "votes": 936,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 162
+  },
+  {
+   "model": "Grok Code Fast 1",
+   "organization": "xai",
+   "license": "Proprietary",
+   "score": 1165.7585264425502,
+   "votes": 780,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 163
+  },
+  {
+   "model": "Grok 4 Fast (Reasoning)",
+   "organization": "xai",
+   "license": "Proprietary",
+   "score": 1158.2243861898205,
+   "votes": 741,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 164
+  },
+  {
+   "model": "Devstral Medium (2507)",
+   "organization": "mistral",
+   "license": "Proprietary",
+   "score": 1071.9685881088085,
+   "votes": 833,
+   "publish_date": "2026-12-04",
+   "category": "overall",
+   "rank": 165
+  }
+ ]
+}
