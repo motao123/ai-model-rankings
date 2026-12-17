@@ -1,7 +1,26 @@
 {
- "generated_at": "2026-12-16T10:50:35Z",
- "date": "2026-12-16",
- "total": 0,
- "degraded": 0,
- "items": []
+ "generated_at": "2026-12-17T04:21:30Z",
+ "date": "2026-12-17",
+ "total": 3,
+ "degraded": 3,
+ "items": [
+  {
+   "source": "lmarena_text",
+   "status": "fallback",
+   "layer": "lkg",
+   "error": "抓取异常: LMArena 全部子榜抓取失败"
+  },
+  {
+   "source": "lmarena_webdev",
+   "status": "fallback",
+   "layer": "lkg",
+   "error": "抓取异常: LMArena 全部子榜抓取失败"
+  },
+  {
+   "source": "lmarena_agent",
+   "status": "fallback",
+   "layer": "lkg",
+   "error": "抓取异常: LMArena 全部子榜抓取失败"
+  }
+ ]
 }

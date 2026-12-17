@@ -1,9 +1,9 @@
 {
  "aa_intelligence": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "rows": 12,
   "checksum": "a0d2ae487f097e0f",
-  "promoted_at": "2026-12-16T10:50:02Z"
+  "promoted_at": "2026-12-17T04:19:45Z"
  },
  "livecodebench": {
   "date": "2026-12-14",
@@ -30,10 +30,10 @@
   "promoted_at": "2026-12-16T10:50:09Z"
  },
  "open_llm": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "rows": 60,
-  "checksum": "7c090bec86399c44",
-  "promoted_at": "2026-12-16T10:50:35Z"
+  "checksum": "f373b904b37f915c",
+  "promoted_at": "2026-12-17T04:21:30Z"
  },
  "superclue": {
   "date": "2026-12-14",
