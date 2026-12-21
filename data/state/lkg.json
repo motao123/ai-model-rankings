@@ -1,44 +1,44 @@
 {
  "aa_intelligence": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "rows": 12,
   "checksum": "faca172705b67736",
-  "promoted_at": "2026-12-20T03:17:40Z"
+  "promoted_at": "2026-12-21T03:39:22Z"
  },
  "livecodebench": {
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "rows": 28,
   "checksum": "594295cb3a7b6f68",
-  "promoted_at": "2026-12-14T11:59:58Z"
+  "promoted_at": "2026-12-21T03:39:27Z"
  },
  "lmarena_text": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "rows": 431,
   "checksum": "5c57aaefb69f2c05",
-  "promoted_at": "2026-12-20T03:17:44Z"
+  "promoted_at": "2026-12-21T03:39:27Z"
  },
  "lmarena_webdev": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "rows": 173,
   "checksum": "c3f5718220bbe3fe",
-  "promoted_at": "2026-12-20T03:17:44Z"
+  "promoted_at": "2026-12-21T03:39:27Z"
  },
  "lmarena_agent": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "rows": 78,
   "checksum": "7cec4a10212c57d9",
-  "promoted_at": "2026-12-20T03:17:44Z"
+  "promoted_at": "2026-12-21T03:39:27Z"
  },
  "open_llm": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "rows": 60,
   "checksum": "758fac9b189886f0",
-  "promoted_at": "2026-12-20T03:17:51Z"
+  "promoted_at": "2026-12-21T03:39:34Z"
  },
  "superclue": {
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "rows": 21,
   "checksum": "08736d0934888081",
-  "promoted_at": "2026-12-14T12:00:08Z"
+  "promoted_at": "2026-12-21T03:39:37Z"
  }
 }
