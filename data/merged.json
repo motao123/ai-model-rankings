@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T03:39:37Z",
- "date": "2026-12-21",
+ "generated_at": "2026-12-22T05:13:36Z",
+ "date": "2026-12-22",
  "disclaimer": "本站为第三方数据聚合展示，所有分数与排名均来自 LMArena / Artificial Analysis / SuperCLUE / LiveCodeBench / Hugging Face 等原始榜单，本站不修改任何分数，也不自行计算跨榜综合总分。各榜单评测口径不同，分数不可直接横向比较，跨榜对比仅用于观察同一模型在不同方法论下的相对表现。",
  "boards": {
   "lmarena_text": {
@@ -13,11 +13,11 @@
    "license": "CC-BY-4.0",
    "fetched_at": "2026-12-21T03:39:25Z",
    "publish_date": "2026-12-18",
-   "compared_with": "2026-12-20",
-   "stale": false,
-   "stale_from": null,
-   "stale_days": 0,
-   "channel": "hf-datasets-server",
+   "compared_with": "2026-12-21",
+   "stale": true,
+   "stale_from": "2026-12-21",
+   "stale_days": 1,
+   "channel": "lkg",
    "mirror_note": null,
    "manual": false,
    "manual_note": null,
@@ -9519,9 +9519,9 @@
    "source_url": "https://artificialanalysis.ai/text/intelligence-index",
    "dataset_url": "https://artificialanalysis.ai/",
    "license": "© Artificial Analysis，本站仅聚合展示",
-   "fetched_at": "2026-12-21T03:39:22Z",
-   "publish_date": "2026-12-21",
-   "compared_with": "2026-12-20",
+   "fetched_at": "2026-12-22T05:12:42Z",
+   "publish_date": "2026-12-22",
+   "compared_with": "2026-12-21",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -9536,12 +9536,32 @@
    "tie_rule": null,
    "rows": [
     {
+     "model": "Claude Opus 5.6",
+     "slug": "claude-opus-5-6",
+     "label": "Claude Opus 5.6 (max)",
+     "score": 64.82,
+     "price": 11.557824559869363,
+     "rank": 1,
+     "id": "claude-opus-5",
+     "display_name": "Claude Opus 5",
+     "vendor": "Anthropic",
+     "vendor_raw": null,
+     "region": "us",
+     "open": false,
+     "variant": null,
+     "registered": true,
+     "trend": 0,
+     "is_new": true,
+     "tie_rank": 1,
+     "tie_size": 1
+    },
+    {
      "model": "Claude Fable 5.2",
      "slug": "claude-fable-5-2",
      "label": "Claude Fable 5.2 (max)",
      "score": 61.62,
      "price": 32.62961090672733,
-     "rank": 1,
+     "rank": 2,
      "id": "claude-fable-5",
      "display_name": "Claude Fable 5",
      "vendor": "Anthropic",
@@ -9550,9 +9570,9 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": 0,
+     "trend": -1,
      "is_new": false,
-     "tie_rank": 1,
+     "tie_rank": 2,
      "tie_size": 1
     },
     {
@@ -9561,7 +9581,7 @@
      "label": "GPT-6.3 Astra (max)",
      "score": 61.46,
      "price": 8.064724848786053,
-     "rank": 2,
+     "rank": 3,
      "id": "gpt63astra",
      "display_name": "GPT-6.3 Astra",
      "vendor": "OpenAI",
@@ -9570,9 +9590,9 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": 0,
+     "trend": -1,
      "is_new": false,
-     "tie_rank": 2,
+     "tie_rank": 3,
      "tie_size": 1
     },
     {
@@ -9581,7 +9601,7 @@
      "label": "Gemini 4 Neon (xhigh)",
      "score": 59.1,
      "price": 7.520994304010371,
-     "rank": 3,
+     "rank": 4,
      "id": "gemini4neon",
      "display_name": "Gemini 4 Neon",
      "vendor": "Google DeepMind",
@@ -9590,27 +9610,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": 0,
-     "is_new": false,
-     "tie_rank": 3,
-     "tie_size": 1
-    },
-    {
-     "model": "Claude Opus 5.5",
-     "slug": "claude-opus-5-5",
-     "label": "Claude Opus 5.5 (max)",
-     "score": 55.13,
-     "price": 12.222114525505983,
-     "rank": 4,
-     "id": "claude-opus-5.5",
-     "display_name": "Claude Opus 5.5",
-     "vendor": "Anthropic",
-     "vendor_raw": null,
-     "region": "us",
-     "open": false,
-     "variant": null,
-     "registered": true,
-     "trend": 0,
+     "trend": -1,
      "is_new": false,
      "tie_rank": 4,
      "tie_size": 1
@@ -9658,7 +9658,7 @@
     {
      "model": "Kimi K3.1 Pro",
      "slug": "kimi-k3-1-pro",
-     "label": "Kimi K3.1 Pro",
+     "label": "Kimi K3.1 Pro (max)",
      "score": 43.06,
      "price": 4.59363842865948,
      "rank": 7,
@@ -9787,7 +9787,7 @@
    "license": "© SuperCLUE，本站仅聚合展示",
    "fetched_at": "2026-12-21T03:39:37Z",
    "publish_date": "2026-11-01",
-   "compared_with": "2026-12-14",
+   "compared_with": "2026-12-21",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -10191,11 +10191,11 @@
    "license": "CC-BY-4.0",
    "fetched_at": "2026-12-21T03:39:27Z",
    "publish_date": "2026-12-18",
-   "compared_with": "2026-12-20",
-   "stale": false,
-   "stale_from": null,
-   "stale_days": 0,
-   "channel": "hf-datasets-server",
+   "compared_with": "2026-12-21",
+   "stale": true,
+   "stale_from": "2026-12-21",
+   "stale_days": 1,
+   "channel": "lkg",
    "mirror_note": null,
    "manual": false,
    "manual_note": null,
@@ -14023,11 +14023,11 @@
    "license": "CC-BY-4.0",
    "fetched_at": "2026-12-21T03:39:27Z",
    "publish_date": "2026-12-18",
-   "compared_with": "2026-12-20",
-   "stale": false,
-   "stale_from": null,
-   "stale_days": 0,
-   "channel": "hf-datasets-server",
+   "compared_with": "2026-12-21",
+   "stale": true,
+   "stale_from": "2026-12-21",
+   "stale_days": 1,
+   "channel": "lkg",
    "mirror_note": null,
    "manual": false,
    "manual_note": null,
@@ -15765,7 +15765,7 @@
    "license": "官方公开数据",
    "fetched_at": "2026-12-21T03:39:27Z",
    "publish_date": "2025-04-07",
-   "compared_with": "2026-12-14",
+   "compared_with": "2026-12-21",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -16321,9 +16321,9 @@
    "source_url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
    "dataset_url": "https://huggingface.co/datasets/open-llm-leaderboard/contents",
    "license": "归档数据（榜单已于 2025-03 退役）",
-   "fetched_at": "2026-12-21T03:39:34Z",
+   "fetched_at": "2026-12-22T05:13:36Z",
    "publish_date": "2025-03",
-   "compared_with": "2026-12-20",
+   "compared_with": "2026-12-21",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -18015,7 +18015,7 @@
    },
    "group_count": 3,
    "appearance_count": 5,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18073,7 +18073,7 @@
    },
    "group_count": 3,
    "appearance_count": 5,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18124,7 +18124,7 @@
    },
    "group_count": 3,
    "appearance_count": 4,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18174,7 +18174,7 @@
    },
    "group_count": 3,
    "appearance_count": 4,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18199,11 +18199,11 @@
      "variant": "max"
     },
     "aa_intelligence": {
-     "rank": 2,
+     "rank": 3,
      "score": 61.46,
      "metric": "Intelligence Index",
      "is_new": false,
-     "trend": 0,
+     "trend": -1,
      "variant": null
     },
     "lmarena_webdev": {
@@ -18225,7 +18225,7 @@
    },
    "group_count": 2,
    "appearance_count": 4,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18275,7 +18275,7 @@
    },
    "group_count": 2,
    "appearance_count": 4,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18299,11 +18299,11 @@
      "variant": "xhigh"
     },
     "aa_intelligence": {
-     "rank": 3,
+     "rank": 4,
      "score": 59.1,
      "metric": "Intelligence Index",
      "is_new": false,
-     "trend": 0,
+     "trend": -1,
      "variant": null
     },
     "lmarena_webdev": {
@@ -18325,58 +18325,58 @@
    },
    "group_count": 2,
    "appearance_count": 4,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
   {
-   "id": "claude-opus-5.5",
-   "display_name": "Claude Opus 5.5",
+   "id": "claude-opus-5",
+   "display_name": "Claude Opus 5",
    "vendor": "Anthropic",
    "region": "us",
    "open": false,
    "registered": true,
    "variants": [
-    "high",
-    "max"
+    "max",
+    "high"
    ],
    "appearances": {
     "lmarena_text": {
-     "rank": 5,
-     "score": 1510.7505394334635,
+     "rank": 7,
+     "score": 1506.2909733046056,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 0,
-     "variant": "high"
+     "trend": 4,
+     "variant": "max"
     },
     "aa_intelligence": {
-     "rank": 4,
-     "score": 55.13,
+     "rank": 1,
+     "score": 64.82,
      "metric": "Intelligence Index",
-     "is_new": false,
+     "is_new": true,
      "trend": 0,
      "variant": null
     },
     "lmarena_webdev": {
-     "rank": 2,
-     "score": 1818.6813753976987,
+     "rank": 20,
+     "score": 1692.0763585792847,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 0,
+     "trend": 10,
      "variant": "max"
     },
     "lmarena_agent": {
-     "rank": 3,
-     "score": 0.2754998902311716,
+     "rank": 21,
+     "score": 0.0985755298291594,
      "metric": "IPS Score",
      "is_new": false,
-     "trend": 5,
+     "trend": 0,
      "variant": "max"
     }
    },
    "group_count": 2,
    "appearance_count": 4,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18426,7 +18426,7 @@
    },
    "group_count": 2,
    "appearance_count": 4,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18474,7 +18474,7 @@
    },
    "group_count": 2,
    "appearance_count": 4,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18500,11 +18500,11 @@
      "variant": "high"
     },
     "aa_intelligence": {
-     "rank": 1,
+     "rank": 2,
      "score": 61.62,
      "metric": "Intelligence Index",
      "is_new": false,
-     "trend": 0,
+     "trend": -1,
      "variant": null
     },
     "lmarena_webdev": {
@@ -18526,7 +18526,7 @@
    },
    "group_count": 2,
    "appearance_count": 4,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18574,7 +18574,7 @@
    },
    "group_count": 2,
    "appearance_count": 4,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18624,7 +18624,7 @@
    },
    "group_count": 2,
    "appearance_count": 4,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18672,7 +18672,7 @@
    },
    "group_count": 2,
    "appearance_count": 4,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18720,7 +18720,7 @@
    },
    "group_count": 2,
    "appearance_count": 4,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18771,7 +18771,7 @@
    },
    "group_count": 2,
    "appearance_count": 4,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18821,7 +18821,7 @@
    },
    "group_count": 2,
    "appearance_count": 4,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18869,7 +18869,7 @@
    },
    "group_count": 2,
    "appearance_count": 4,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18919,7 +18919,7 @@
    },
    "group_count": 2,
    "appearance_count": 4,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -18961,7 +18961,7 @@
    },
    "group_count": 2,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -19001,7 +19001,7 @@
    },
    "group_count": 2,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -19041,7 +19041,7 @@
    },
    "group_count": 2,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -19083,7 +19083,50 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
+   "confidence": "partial",
+   "reference_only": false
+  },
+  {
+   "id": "claude-opus-5.5",
+   "display_name": "Claude Opus 5.5",
+   "vendor": "Anthropic",
+   "region": "us",
+   "open": false,
+   "registered": true,
+   "variants": [
+    "high",
+    "max"
+   ],
+   "appearances": {
+    "lmarena_text": {
+     "rank": 5,
+     "score": 1510.7505394334635,
+     "metric": "Arena Score",
+     "is_new": false,
+     "trend": 0,
+     "variant": "high"
+    },
+    "lmarena_webdev": {
+     "rank": 2,
+     "score": 1818.6813753976987,
+     "metric": "Arena Score",
+     "is_new": false,
+     "trend": 0,
+     "variant": "max"
+    },
+    "lmarena_agent": {
+     "rank": 3,
+     "score": 0.2754998902311716,
+     "metric": "IPS Score",
+     "is_new": false,
+     "trend": 5,
+     "variant": "max"
+    }
+   },
+   "group_count": 1,
+   "appearance_count": 3,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19125,50 +19168,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
-   "confidence": "partial",
-   "reference_only": false
-  },
-  {
-   "id": "claude-opus-5",
-   "display_name": "Claude Opus 5",
-   "vendor": "Anthropic",
-   "region": "us",
-   "open": false,
-   "registered": true,
-   "variants": [
-    "max",
-    "high"
-   ],
-   "appearances": {
-    "lmarena_text": {
-     "rank": 7,
-     "score": 1506.2909733046056,
-     "metric": "Arena Score",
-     "is_new": false,
-     "trend": 4,
-     "variant": "max"
-    },
-    "lmarena_webdev": {
-     "rank": 20,
-     "score": 1692.0763585792847,
-     "metric": "Arena Score",
-     "is_new": false,
-     "trend": 10,
-     "variant": "max"
-    },
-    "lmarena_agent": {
-     "rank": 21,
-     "score": 0.0985755298291594,
-     "metric": "IPS Score",
-     "is_new": false,
-     "trend": 0,
-     "variant": "max"
-    }
-   },
-   "group_count": 1,
-   "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19210,7 +19210,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19252,7 +19252,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19294,7 +19294,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19337,7 +19337,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19379,7 +19379,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19421,7 +19421,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19463,7 +19463,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19505,7 +19505,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19549,7 +19549,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19591,7 +19591,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19637,7 +19637,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19679,7 +19679,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19721,7 +19721,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19761,7 +19761,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19803,7 +19803,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19845,7 +19845,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19885,7 +19885,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19927,7 +19927,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -19970,7 +19970,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -20013,7 +20013,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -20053,7 +20053,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -20093,7 +20093,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -20135,7 +20135,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -20177,7 +20177,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -20219,7 +20219,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -20261,7 +20261,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -20305,7 +20305,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -20345,7 +20345,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -20379,7 +20379,7 @@
    },
    "group_count": 2,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -20411,7 +20411,7 @@
    },
    "group_count": 2,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -20447,7 +20447,7 @@
    },
    "group_count": 2,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -20481,7 +20481,7 @@
    },
    "group_count": 2,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -20515,7 +20515,7 @@
    },
    "group_count": 2,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -20547,7 +20547,7 @@
    },
    "group_count": 2,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -20582,7 +20582,7 @@
    },
    "group_count": 2,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -20616,7 +20616,7 @@
    },
    "group_count": 2,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -20652,7 +20652,7 @@
    },
    "group_count": 2,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -20686,7 +20686,7 @@
    },
    "group_count": 2,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -20722,7 +20722,7 @@
    },
    "group_count": 2,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -20754,7 +20754,7 @@
    },
    "group_count": 2,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -20786,7 +20786,7 @@
    },
    "group_count": 2,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -20818,7 +20818,7 @@
    },
    "group_count": 2,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -20852,7 +20852,7 @@
    },
    "group_count": 2,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -20884,7 +20884,7 @@
    },
    "group_count": 2,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": false
   },
@@ -20918,7 +20918,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -20952,7 +20952,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -20986,7 +20986,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21021,7 +21021,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21053,7 +21053,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21085,7 +21085,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21119,7 +21119,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21153,7 +21153,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21188,7 +21188,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21222,7 +21222,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21254,7 +21254,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21286,7 +21286,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21320,7 +21320,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21352,7 +21352,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21384,7 +21384,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21416,7 +21416,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21448,7 +21448,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21483,7 +21483,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21518,7 +21518,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21550,7 +21550,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21582,7 +21582,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21614,7 +21614,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21646,7 +21646,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21680,7 +21680,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21712,7 +21712,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21747,7 +21747,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21779,7 +21779,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21814,7 +21814,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21846,7 +21846,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21878,7 +21878,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21913,7 +21913,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21945,7 +21945,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -21979,7 +21979,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22011,7 +22011,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22043,7 +22043,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22075,7 +22075,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22107,7 +22107,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22139,7 +22139,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22174,7 +22174,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22206,7 +22206,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22238,7 +22238,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22274,7 +22274,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22306,7 +22306,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22338,7 +22338,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22372,7 +22372,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22404,7 +22404,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22439,7 +22439,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22471,7 +22471,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22505,7 +22505,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22540,7 +22540,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22572,7 +22572,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22604,7 +22604,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22636,7 +22636,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22668,7 +22668,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22700,7 +22700,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22734,7 +22734,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22766,7 +22766,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22798,7 +22798,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22832,7 +22832,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22864,7 +22864,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22896,7 +22896,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22928,7 +22928,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": false
   },
@@ -22968,7 +22968,7 @@
    },
    "group_count": 2,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "verified",
    "reference_only": true
   },
@@ -23008,7 +23008,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": true
   },
@@ -23048,7 +23048,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": true
   },
@@ -23088,7 +23088,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": true
   },
@@ -23128,7 +23128,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": true
   },
@@ -23168,7 +23168,7 @@
    },
    "group_count": 1,
    "appearance_count": 3,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": true
   },
@@ -23203,7 +23203,7 @@
    },
    "group_count": 1,
    "appearance_count": 2,
-   "has_stale": false,
+   "has_stale": true,
    "confidence": "partial",
    "reference_only": true
   }
@@ -23313,12 +23313,12 @@
     "label": "综合智能",
     "basis": "Artificial Analysis Intelligence Index",
     "board": "Artificial Analysis 智能指数榜",
-    "id": "claude-fable-5",
-    "model": "Claude Fable 5",
+    "id": "claude-opus-5",
+    "model": "Claude Opus 5",
     "vendor": "Anthropic",
     "region": "us",
     "open": false,
-    "score": 61.62,
+    "score": 64.82,
     "rank": 1,
     "tie_rank": 1,
     "tie_size": 1,
@@ -23414,5 +23414,24 @@
    "self_check_failures": []
   }
  },
- "failures": []
+ "failures": [
+  {
+   "source": "lmarena_text",
+   "status": "fallback",
+   "layer": "lkg",
+   "error": "抓取异常: LMArena 全部子榜抓取失败"
+  },
+  {
+   "source": "lmarena_webdev",
+   "status": "fallback",
+   "layer": "lkg",
+   "error": "抓取异常: LMArena 全部子榜抓取失败"
+  },
+  {
+   "source": "lmarena_agent",
+   "status": "fallback",
+   "layer": "lkg",
+   "error": "抓取异常: LMArena 全部子榜抓取失败"
+  }
+ ]
 }
