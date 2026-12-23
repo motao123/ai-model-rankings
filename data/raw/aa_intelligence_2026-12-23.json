@@ -1,0 +1,112 @@
+{
+ "source_id": "aa_intelligence",
+ "board": "Artificial Analysis 智能指数榜",
+ "metric": "Intelligence Index",
+ "kind": "objective_benchmark",
+ "source_url": "https://artificialanalysis.ai/text/intelligence-index",
+ "dataset_url": "https://artificialanalysis.ai/",
+ "license": "© Artificial Analysis，本站仅聚合展示",
+ "fetched_at": "2026-12-23T04:29:27Z",
+ "publish_date": "2026-12-23",
+ "channel": "html-flight-payload",
+ "mirror_note": null,
+ "price_unit": "USD per 1M blended tokens",
+ "rows": [
+  {
+   "model": "Claude Opus 5.6",
+   "slug": "claude-opus-5-6",
+   "label": "Claude Opus 5.6 (max)",
+   "score": 64.82,
+   "price": 11.557824559869363,
+   "rank": 1
+  },
+  {
+   "model": "Claude Fable 5.2",
+   "slug": "claude-fable-5-2",
+   "label": "Claude Fable 5.2 (max)",
+   "score": 61.62,
+   "price": 32.62961090672733,
+   "rank": 2
+  },
+  {
+   "model": "GPT-6.3 Astra",
+   "slug": "gpt-6-3-astra",
+   "label": "GPT-6.3 Astra (max)",
+   "score": 61.46,
+   "price": 8.064724848786053,
+   "rank": 3
+  },
+  {
+   "model": "Gemini 4 Neon",
+   "slug": "gemini-4-neon",
+   "label": "Gemini 4 Neon (xhigh)",
+   "score": 59.1,
+   "price": 7.520994304010371,
+   "rank": 4
+  },
+  {
+   "model": "GPT-6.2 Sol",
+   "slug": "gpt-6-2-sol",
+   "label": "GPT-6.2 Sol (max)",
+   "score": 53.81,
+   "price": 1.142096342383229,
+   "rank": 5
+  },
+  {
+   "model": "Muse Wonder Full",
+   "slug": "muse-wonder-full",
+   "label": "Muse Wonder Full (max)",
+   "score": 46.49,
+   "price": null,
+   "rank": 6
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "slug": "kimi-k3-1-pro",
+   "label": "Kimi K3.1 Pro (max)",
+   "score": 43.06,
+   "price": 4.59363842865948,
+   "rank": 7
+  },
+  {
+   "model": "Muse Wonder",
+   "slug": "muse-wonder",
+   "label": "Muse Wonder (max)",
+   "score": 39.88,
+   "price": 7.8260777668118156,
+   "rank": 8
+  },
+  {
+   "model": "Qwen4 Max",
+   "slug": "qwen4-max",
+   "label": "Qwen4 Max",
+   "score": 39.24,
+   "price": 3.715347234292452,
+   "rank": 9
+  },
+  {
+   "model": "DeepSeek V4.1 Flash 1214",
+   "slug": "deepseek-v4-1-flash",
+   "label": "DeepSeek V4.1 Flash 1214 (max)",
+   "score": 37.67,
+   "price": 0.9747266452306731,
+   "rank": 10
+  },
+  {
+   "model": "Amazon Ergo",
+   "slug": "amazon-ergo",
+   "label": "Amazon Ergo",
+   "score": 34.83,
+   "price": 2.122195154847888,
+   "rank": 11
+  },
+  {
+   "model": "Grok 4.7",
+   "slug": "grok-4-7",
+   "label": "Grok 4.7 (xhigh)",
+   "score": 34.01,
+   "price": 14.886069131806668,
+   "rank": 12
+  }
+ ]
+}
