@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T04:38:52Z",
- "date": "2026-12-30",
+ "generated_at": "2026-12-31T04:44:29Z",
+ "date": "2026-12-31",
  "disclaimer": "本站为第三方数据聚合展示，所有分数与排名均来自 LMArena / Artificial Analysis / SuperCLUE / LiveCodeBench / Hugging Face 等原始榜单，本站不修改任何分数，也不自行计算跨榜综合总分。各榜单评测口径不同，分数不可直接横向比较，跨榜对比仅用于观察同一模型在不同方法论下的相对表现。",
  "boards": {
   "lmarena_text": {
@@ -11,9 +11,9 @@
    "source_url": "https://lmarena.ai/leaderboard",
    "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC-BY-4.0",
-   "fetched_at": "2026-12-30T04:38:43Z",
+   "fetched_at": "2026-12-31T04:44:21Z",
    "publish_date": "2026-12-28",
-   "compared_with": "2026-12-29",
+   "compared_with": "2026-12-30",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -9651,9 +9651,9 @@
    "source_url": "https://artificialanalysis.ai/text/intelligence-index",
    "dataset_url": "https://artificialanalysis.ai/",
    "license": "© Artificial Analysis，本站仅聚合展示",
-   "fetched_at": "2026-12-30T04:38:39Z",
-   "publish_date": "2026-12-30",
-   "compared_with": "2026-12-29",
+   "fetched_at": "2026-12-31T04:44:19Z",
+   "publish_date": "2026-12-31",
+   "compared_with": "2026-12-30",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -9712,7 +9712,7 @@
      "slug": "gpt-6-3-astra",
      "label": "GPT-6.3 Astra (max)",
      "score": 61.46,
-     "price": 8.705127900525158,
+     "price": 9.327262286781416,
      "rank": 3,
      "id": "gpt63astra",
      "display_name": "GPT-6.3 Astra",
@@ -9732,7 +9732,7 @@
      "slug": "gemini-4-neon",
      "label": "Gemini 4 Neon (xhigh)",
      "score": 59.39,
-     "price": 10.809636799319719,
+     "price": 10.790864736849727,
      "rank": 4,
      "id": "gemini4neon",
      "display_name": "Gemini 4 Neon",
@@ -9892,7 +9892,7 @@
      "slug": "grok-4-7",
      "label": "Grok 4.7 (xhigh)",
      "score": 34.39,
-     "price": 16.07420288410139,
+     "price": 14.481636274606574,
      "rank": 12,
      "id": "grok-4.7",
      "display_name": "Grok 4.7",
@@ -10321,9 +10321,9 @@
    "source_url": "https://lmarena.ai/leaderboard",
    "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC-BY-4.0",
-   "fetched_at": "2026-12-30T04:38:44Z",
+   "fetched_at": "2026-12-31T04:44:22Z",
    "publish_date": "2026-12-29",
-   "compared_with": "2026-12-29",
+   "compared_with": "2026-12-30",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -10420,7 +10420,7 @@
      "open": false,
      "variant": "max",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 4,
      "tie_size": 1
@@ -10442,7 +10442,7 @@
      "open": false,
      "variant": "xhigh",
      "registered": true,
-     "trend": 41,
+     "trend": 42,
      "is_new": false,
      "tie_rank": 5,
      "tie_size": 1
@@ -10464,7 +10464,7 @@
      "open": null,
      "variant": "max",
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 6,
      "tie_size": 1
@@ -10486,7 +10486,7 @@
      "open": true,
      "variant": "max",
      "registered": true,
-     "trend": 24,
+     "trend": 25,
      "is_new": false,
      "tie_rank": 7,
      "tie_size": 1
@@ -10508,7 +10508,7 @@
      "open": false,
      "variant": "xhigh",
      "registered": true,
-     "trend": 11,
+     "trend": 12,
      "is_new": false,
      "tie_rank": 8,
      "tie_size": 1
@@ -10530,7 +10530,7 @@
      "open": false,
      "variant": "max",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 9,
      "tie_size": 1
@@ -10552,7 +10552,7 @@
      "open": null,
      "variant": "xhigh",
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 10,
      "tie_size": 1
@@ -10574,7 +10574,7 @@
      "open": null,
      "variant": "high",
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 11,
      "tie_size": 1
@@ -10596,7 +10596,7 @@
      "open": null,
      "variant": "max",
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 12,
      "tie_size": 1
@@ -10618,7 +10618,7 @@
      "open": null,
      "variant": "xhigh",
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 13,
      "tie_size": 1
@@ -10640,7 +10640,7 @@
      "open": false,
      "variant": "max",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 14,
      "tie_size": 1
@@ -10684,7 +10684,7 @@
      "open": false,
      "variant": "max",
      "registered": true,
-     "trend": -2,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 16,
      "tie_size": 1
@@ -10728,7 +10728,7 @@
      "open": null,
      "variant": "xhigh / max",
      "registered": false,
-     "trend": -2,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 18,
      "tie_size": 1
@@ -10750,7 +10750,7 @@
      "open": null,
      "variant": "max",
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 19,
      "tie_size": 1
@@ -10772,7 +10772,7 @@
      "open": false,
      "variant": "high",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 20,
      "tie_size": 1
@@ -10794,7 +10794,7 @@
      "open": null,
      "variant": "xhigh",
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 21,
      "tie_size": 1
@@ -10860,7 +10860,7 @@
      "open": null,
      "variant": "max",
      "registered": false,
-     "trend": -2,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 24,
      "tie_size": 1
@@ -10904,7 +10904,7 @@
      "open": false,
      "variant": "high",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 26,
      "tie_size": 1
@@ -10926,7 +10926,7 @@
      "open": true,
      "variant": "max",
      "registered": true,
-     "trend": 4,
+     "trend": 5,
      "is_new": false,
      "tie_rank": 27,
      "tie_size": 1
@@ -10948,7 +10948,7 @@
      "open": false,
      "variant": "max",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 28,
      "tie_size": 1
@@ -10970,7 +10970,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 29,
      "tie_size": 1
@@ -10992,7 +10992,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": 0,
+     "trend": 1,
      "is_new": false,
      "tie_rank": 30,
      "tie_size": 1
@@ -11014,7 +11014,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 31,
      "tie_size": 1
@@ -11036,7 +11036,7 @@
      "open": true,
      "variant": "max",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 32,
      "tie_size": 1
@@ -11102,7 +11102,7 @@
      "open": null,
      "variant": "max",
      "registered": false,
-     "trend": -3,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 35,
      "tie_size": 1
@@ -11124,7 +11124,7 @@
      "open": null,
      "variant": "max",
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 36,
      "tie_size": 1
@@ -11146,7 +11146,7 @@
      "open": true,
      "variant": "max",
      "registered": true,
-     "trend": 13,
+     "trend": 14,
      "is_new": false,
      "tie_rank": 37,
      "tie_size": 1
@@ -11168,7 +11168,7 @@
      "open": null,
      "variant": null,
      "registered": true,
-     "trend": 24,
+     "trend": 25,
      "is_new": false,
      "tie_rank": 38,
      "tie_size": 1
@@ -11190,7 +11190,7 @@
      "open": null,
      "variant": "max",
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 39,
      "tie_size": 1
@@ -11212,7 +11212,7 @@
      "open": false,
      "variant": "xhigh",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 40,
      "tie_size": 1
@@ -11234,7 +11234,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 41,
      "tie_size": 1
@@ -11256,7 +11256,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 42,
      "tie_size": 1
@@ -11278,7 +11278,7 @@
      "open": null,
      "variant": "high",
      "registered": true,
-     "trend": 19,
+     "trend": 20,
      "is_new": false,
      "tie_rank": 43,
      "tie_size": 1
@@ -11300,7 +11300,7 @@
      "open": null,
      "variant": "preview",
      "registered": true,
-     "trend": 18,
+     "trend": 19,
      "is_new": false,
      "tie_rank": 44,
      "tie_size": 1
@@ -11322,7 +11322,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 45,
      "tie_size": 1
@@ -11344,7 +11344,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 46,
      "tie_size": 1
@@ -11366,7 +11366,7 @@
      "open": false,
      "variant": "high",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 47,
      "tie_size": 1
@@ -11388,7 +11388,7 @@
      "open": true,
      "variant": "max",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 48,
      "tie_size": 1
@@ -11410,7 +11410,7 @@
      "open": false,
      "variant": "high",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 49,
      "tie_size": 1
@@ -11432,7 +11432,7 @@
      "open": null,
      "variant": "preview",
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 50,
      "tie_size": 1
@@ -11454,7 +11454,7 @@
      "open": true,
      "variant": "xhigh",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 51,
      "tie_size": 1
@@ -11476,7 +11476,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 52,
      "tie_size": 1
@@ -11498,7 +11498,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 53,
      "tie_size": 1
@@ -11520,7 +11520,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 54,
      "tie_size": 1
@@ -11542,7 +11542,7 @@
      "open": true,
      "variant": "max",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 55,
      "tie_size": 1
@@ -11564,7 +11564,7 @@
      "open": null,
      "variant": "max",
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 56,
      "tie_size": 1
@@ -11586,7 +11586,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 57,
      "tie_size": 1
@@ -11608,7 +11608,7 @@
      "open": null,
      "variant": "high",
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 58,
      "tie_size": 1
@@ -11630,7 +11630,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 59,
      "tie_size": 1
@@ -11674,7 +11674,7 @@
      "open": null,
      "variant": "xhigh",
      "registered": false,
-     "trend": -2,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 61,
      "tie_size": 1
@@ -11696,7 +11696,7 @@
      "open": false,
      "variant": "high",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 62,
      "tie_size": 1
@@ -11718,7 +11718,7 @@
      "open": null,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 63,
      "tie_size": 1
@@ -11740,7 +11740,7 @@
      "open": false,
      "variant": "high",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 64,
      "tie_size": 1
@@ -11762,7 +11762,7 @@
      "open": true,
      "variant": "high, 20260813",
      "registered": true,
-     "trend": 42,
+     "trend": 43,
      "is_new": false,
      "tie_rank": 65,
      "tie_size": 1
@@ -11784,7 +11784,7 @@
      "open": true,
      "variant": "high",
      "registered": true,
-     "trend": 53,
+     "trend": 54,
      "is_new": false,
      "tie_rank": 66,
      "tie_size": 1
@@ -11806,7 +11806,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": 31,
+     "trend": 32,
      "is_new": false,
      "tie_rank": 67,
      "tie_size": 1
@@ -11850,7 +11850,7 @@
      "open": false,
      "variant": "max",
      "registered": true,
-     "trend": -2,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 69,
      "tie_size": 1
@@ -11872,7 +11872,7 @@
      "open": null,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 70,
      "tie_size": 1
@@ -11894,7 +11894,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 71,
      "tie_size": 1
@@ -11916,7 +11916,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 72,
      "tie_size": 1
@@ -11982,7 +11982,7 @@
      "open": false,
      "variant": "high",
      "registered": true,
-     "trend": 5,
+     "trend": 6,
      "is_new": false,
      "tie_rank": 75,
      "tie_size": 1
@@ -12004,7 +12004,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 76,
      "tie_size": 1
@@ -12026,7 +12026,7 @@
      "open": false,
      "variant": "high",
      "registered": true,
-     "trend": 4,
+     "trend": 5,
      "is_new": false,
      "tie_rank": 77,
      "tie_size": 1
@@ -12048,7 +12048,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 78,
      "tie_size": 1
@@ -12070,7 +12070,7 @@
      "open": false,
      "variant": "high",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 79,
      "tie_size": 1
@@ -12092,7 +12092,7 @@
      "open": false,
      "variant": "high",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 80,
      "tie_size": 1
@@ -12114,7 +12114,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 81,
      "tie_size": 1
@@ -12136,7 +12136,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 82,
      "tie_size": 1
@@ -12158,7 +12158,7 @@
      "open": true,
      "variant": "xhigh",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 83,
      "tie_size": 1
@@ -12180,7 +12180,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 84,
      "tie_size": 1
@@ -12202,7 +12202,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": 54,
+     "trend": 55,
      "is_new": false,
      "tie_rank": 85,
      "tie_size": 1
@@ -12224,7 +12224,7 @@
      "open": null,
      "variant": "max",
      "registered": false,
-     "trend": -2,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 86,
      "tie_size": 1
@@ -12246,7 +12246,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": 52,
+     "trend": 53,
      "is_new": false,
      "tie_rank": 87,
      "tie_size": 1
@@ -12268,7 +12268,7 @@
      "open": null,
      "variant": "preview",
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 88,
      "tie_size": 1
@@ -12290,7 +12290,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 89,
      "tie_size": 1
@@ -12312,7 +12312,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": 16,
+     "trend": 17,
      "is_new": false,
      "tie_rank": 90,
      "tie_size": 1
@@ -12334,7 +12334,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 91,
      "tie_size": 1
@@ -12356,7 +12356,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 92,
      "tie_size": 1
@@ -12400,7 +12400,7 @@
      "open": false,
      "variant": "high",
      "registered": true,
-     "trend": 22,
+     "trend": 23,
      "is_new": false,
      "tie_rank": 94,
      "tie_size": 1
@@ -12422,7 +12422,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 95,
      "tie_size": 1
@@ -12444,7 +12444,7 @@
      "open": false,
      "variant": "medium",
      "registered": true,
-     "trend": 20,
+     "trend": 21,
      "is_new": false,
      "tie_rank": 96,
      "tie_size": 1
@@ -12466,7 +12466,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": 9,
+     "trend": 10,
      "is_new": false,
      "tie_rank": 97,
      "tie_size": 1
@@ -12488,7 +12488,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 98,
      "tie_size": 1
@@ -12510,7 +12510,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 99,
      "tie_size": 1
@@ -12532,7 +12532,7 @@
      "open": null,
      "variant": "preview / max",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 100,
      "tie_size": 1
@@ -12554,7 +12554,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 101,
      "tie_size": 1
@@ -12576,7 +12576,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 102,
      "tie_size": 1
@@ -12598,7 +12598,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 103,
      "tie_size": 1
@@ -12620,7 +12620,7 @@
      "open": true,
      "variant": "high / preview",
      "registered": true,
-     "trend": 3,
+     "trend": 4,
      "is_new": false,
      "tie_rank": 104,
      "tie_size": 1
@@ -12642,7 +12642,7 @@
      "open": null,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 105,
      "tie_size": 1
@@ -12664,7 +12664,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": 33,
+     "trend": 34,
      "is_new": false,
      "tie_rank": 106,
      "tie_size": 1
@@ -12686,7 +12686,7 @@
      "open": false,
      "variant": "codex harness",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 107,
      "tie_size": 1
@@ -12708,7 +12708,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 108,
      "tie_size": 1
@@ -12730,7 +12730,7 @@
      "open": false,
      "variant": "preview",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 109,
      "tie_size": 1
@@ -12752,7 +12752,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": 29,
+     "trend": 30,
      "is_new": false,
      "tie_rank": 110,
      "tie_size": 1
@@ -12774,7 +12774,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 111,
      "tie_size": 1
@@ -12796,7 +12796,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": 23,
+     "trend": 24,
      "is_new": false,
      "tie_rank": 112,
      "tie_size": 1
@@ -12818,7 +12818,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 113,
      "tie_size": 1
@@ -12840,7 +12840,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 114,
      "tie_size": 1
@@ -12862,7 +12862,7 @@
      "open": true,
      "variant": "thinking",
      "registered": true,
-     "trend": 11,
+     "trend": 12,
      "is_new": false,
      "tie_rank": 115,
      "tie_size": 1
@@ -12884,7 +12884,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 116,
      "tie_size": 1
@@ -12906,7 +12906,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 117,
      "tie_size": 1
@@ -12928,7 +12928,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 118,
      "tie_size": 1
@@ -12950,7 +12950,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 119,
      "tie_size": 1
@@ -12972,7 +12972,7 @@
      "open": true,
      "variant": "high / preview",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 120,
      "tie_size": 1
@@ -12994,7 +12994,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": 31,
+     "trend": 32,
      "is_new": false,
      "tie_rank": 121,
      "tie_size": 1
@@ -13016,7 +13016,7 @@
      "open": false,
      "variant": "medium",
      "registered": true,
-     "trend": 17,
+     "trend": 18,
      "is_new": false,
      "tie_rank": 122,
      "tie_size": 1
@@ -13038,7 +13038,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 123,
      "tie_size": 1
@@ -13060,7 +13060,7 @@
      "open": null,
      "variant": "nvfp4",
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 124,
      "tie_size": 1
@@ -13082,7 +13082,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 125,
      "tie_size": 1
@@ -13104,7 +13104,7 @@
      "open": false,
      "variant": "codex harness",
      "registered": true,
-     "trend": 13,
+     "trend": 14,
      "is_new": false,
      "tie_rank": 126,
      "tie_size": 1
@@ -13126,7 +13126,7 @@
      "open": true,
      "variant": "instant",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 127,
      "tie_size": 1
@@ -13148,7 +13148,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 128,
      "tie_size": 1
@@ -13192,7 +13192,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": 9,
+     "trend": 10,
      "is_new": false,
      "tie_rank": 130,
      "tie_size": 1
@@ -13214,7 +13214,7 @@
      "open": false,
      "variant": "high",
      "registered": true,
-     "trend": 8,
+     "trend": 9,
      "is_new": false,
      "tie_rank": 131,
      "tie_size": 1
@@ -13236,7 +13236,7 @@
      "open": false,
      "variant": "medium",
      "registered": true,
-     "trend": 35,
+     "trend": 36,
      "is_new": false,
      "tie_rank": 132,
      "tie_size": 1
@@ -13258,7 +13258,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 133,
      "tie_size": 1
@@ -13280,7 +13280,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 134,
      "tie_size": 1
@@ -13302,7 +13302,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 135,
      "tie_size": 1
@@ -13324,7 +13324,7 @@
      "open": false,
      "variant": "minimal",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 136,
      "tie_size": 1
@@ -13346,7 +13346,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 137,
      "tie_size": 1
@@ -13368,7 +13368,7 @@
      "open": true,
      "variant": "preview",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 138,
      "tie_size": 1
@@ -13390,7 +13390,7 @@
      "open": false,
      "variant": "reasoning, 0309 / beta",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 139,
      "tie_size": 1
@@ -13412,7 +13412,7 @@
      "open": false,
      "variant": "codex harness",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 140,
      "tie_size": 1
@@ -13434,7 +13434,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 141,
      "tie_size": 1
@@ -13456,7 +13456,7 @@
      "open": null,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 142,
      "tie_size": 1
@@ -13478,7 +13478,7 @@
      "open": true,
      "variant": "thinking",
      "registered": true,
-     "trend": 19,
+     "trend": 20,
      "is_new": false,
      "tie_rank": 143,
      "tie_size": 1
@@ -13500,7 +13500,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 144,
      "tie_size": 1
@@ -13544,7 +13544,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -2,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 146,
      "tie_size": 1
@@ -13566,7 +13566,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 147,
      "tie_size": 1
@@ -13588,7 +13588,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 148,
      "tie_size": 1
@@ -13610,7 +13610,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 149,
      "tie_size": 1
@@ -13632,7 +13632,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 150,
      "tie_size": 1
@@ -13654,7 +13654,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": 16,
+     "trend": 17,
      "is_new": false,
      "tie_rank": 151,
      "tie_size": 1
@@ -13676,7 +13676,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 152,
      "tie_size": 1
@@ -13698,7 +13698,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 153,
      "tie_size": 1
@@ -13720,7 +13720,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": 13,
+     "trend": 14,
      "is_new": false,
      "tie_rank": 154,
      "tie_size": 1
@@ -13742,7 +13742,7 @@
      "open": true,
      "variant": "non-thinking",
      "registered": true,
-     "trend": 5,
+     "trend": 6,
      "is_new": false,
      "tie_rank": 155,
      "tie_size": 1
@@ -13764,7 +13764,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 156,
      "tie_size": 1
@@ -13786,7 +13786,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": 5,
+     "trend": 6,
      "is_new": false,
      "tie_rank": 157,
      "tie_size": 1
@@ -13808,7 +13808,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 158,
      "tie_size": 1
@@ -13830,7 +13830,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 159,
      "tie_size": 1
@@ -13852,7 +13852,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 160,
      "tie_size": 1
@@ -13874,7 +13874,7 @@
      "open": true,
      "variant": "thinking",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 161,
      "tie_size": 1
@@ -13896,7 +13896,7 @@
      "open": true,
      "variant": "instruct",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 162,
      "tie_size": 1
@@ -13918,7 +13918,7 @@
      "open": true,
      "variant": "exp",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 163,
      "tie_size": 1
@@ -13940,7 +13940,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 164,
      "tie_size": 1
@@ -13962,7 +13962,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 165,
      "tie_size": 1
@@ -13984,7 +13984,7 @@
      "open": false,
      "variant": "preview",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 166,
      "tie_size": 1
@@ -14006,7 +14006,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 167,
      "tie_size": 1
@@ -14028,7 +14028,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 168,
      "tie_size": 1
@@ -14050,7 +14050,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 169,
      "tie_size": 1
@@ -14072,7 +14072,7 @@
      "open": false,
      "variant": "reasoning",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 170,
      "tie_size": 1
@@ -14094,7 +14094,7 @@
      "open": null,
      "variant": "thinking",
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 171,
      "tie_size": 1
@@ -14116,7 +14116,7 @@
      "open": null,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 172,
      "tie_size": 1
@@ -14138,7 +14138,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 173,
      "tie_size": 1
@@ -14160,7 +14160,7 @@
      "open": false,
      "variant": "thinking",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 174,
      "tie_size": 1
@@ -14182,7 +14182,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 175,
      "tie_size": 1
@@ -14204,7 +14204,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 176,
      "tie_size": 1
@@ -14226,7 +14226,7 @@
      "open": false,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 177,
      "tie_size": 1
@@ -14248,7 +14248,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 178,
      "tie_size": 1
@@ -14270,7 +14270,7 @@
      "open": false,
      "variant": "reasoning",
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 179,
      "tie_size": 1
@@ -14292,7 +14292,7 @@
      "open": null,
      "variant": "medium",
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 180,
      "tie_size": 1
@@ -14307,9 +14307,9 @@
    "source_url": "https://lmarena.ai/leaderboard",
    "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC-BY-4.0",
-   "fetched_at": "2026-12-30T04:38:44Z",
+   "fetched_at": "2026-12-31T04:44:22Z",
    "publish_date": "2026-12-28",
-   "compared_with": "2026-12-29",
+   "compared_with": "2026-12-30",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -16695,9 +16695,9 @@
    "source_url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
    "dataset_url": "https://huggingface.co/datasets/open-llm-leaderboard/contents",
    "license": "归档数据（榜单已于 2025-03 退役）",
-   "fetched_at": "2026-12-30T04:38:52Z",
+   "fetched_at": "2026-12-31T04:44:29Z",
    "publish_date": "2025-03",
-   "compared_with": "2026-12-29",
+   "compared_with": "2026-12-30",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -18375,7 +18375,7 @@
      "score": 1771.5151982452167,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 24,
+     "trend": 25,
      "variant": "max"
     },
     "lmarena_agent": {
@@ -18433,7 +18433,7 @@
      "score": 1641.1573291439677,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "xhigh"
     },
     "lmarena_agent": {
@@ -18534,7 +18534,7 @@
      "score": 1733.658264012466,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -2,
+     "trend": 0,
      "variant": "xhigh / max"
     },
     "lmarena_agent": {
@@ -18635,7 +18635,7 @@
      "score": 1684.073024905794,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "high"
     },
     "lmarena_agent": {
@@ -18685,7 +18685,7 @@
      "score": 1759.8506408797277,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "xhigh"
     },
     "lmarena_agent": {
@@ -18785,7 +18785,7 @@
      "score": 1626.8617581098124,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -18837,7 +18837,7 @@
      "score": 1815.713841517955,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 41,
+     "trend": 42,
      "variant": "xhigh"
     },
     "lmarena_agent": {
@@ -18885,7 +18885,7 @@
      "score": 1670.470506349464,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 0,
+     "trend": 1,
      "variant": null
     },
     "lmarena_agent": {
@@ -18935,7 +18935,7 @@
      "score": 1619.9210002631494,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "max"
     },
     "lmarena_agent": {
@@ -18983,7 +18983,7 @@
      "score": 1612.051867159256,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -19031,7 +19031,7 @@
      "score": 1635.4617619406715,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -19082,7 +19082,7 @@
      "score": 1750.232351332804,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "max"
     },
     "lmarena_agent": {
@@ -19132,7 +19132,7 @@
      "score": 1582.6670774399913,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "high"
     },
     "lmarena_agent": {
@@ -19180,7 +19180,7 @@
      "score": 1581.8160415805498,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 31,
+     "trend": 32,
      "variant": null
     },
     "lmarena_agent": {
@@ -19230,7 +19230,7 @@
      "score": 1756.035296516391,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "max"
     },
     "lmarena_agent": {
@@ -19280,7 +19280,7 @@
      "score": 1655.936077682416,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -3,
+     "trend": 0,
      "variant": "max"
     },
     "lmarena_agent": {
@@ -19323,7 +19323,7 @@
      "score": 1651.3056777475288,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 24,
+     "trend": 25,
      "variant": null
     },
     "lmarena_agent": {
@@ -19363,7 +19363,7 @@
      "score": 1627.9670534073432,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -19403,7 +19403,7 @@
      "score": 1227.309111720361,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "livecodebench": {
@@ -19445,7 +19445,7 @@
      "score": 1757.8797890636085,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "high"
     },
     "lmarena_agent": {
@@ -19487,7 +19487,7 @@
      "score": 1740.1760772261148,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -2,
+     "trend": 0,
      "variant": "max"
     },
     "lmarena_agent": {
@@ -19530,7 +19530,7 @@
      "score": 1820.805185261784,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "max"
     },
     "lmarena_agent": {
@@ -19572,7 +19572,7 @@
      "score": 1698.0064272393374,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "xhigh"
     },
     "lmarena_agent": {
@@ -19614,7 +19614,7 @@
      "score": 1642.4087783751331,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "max"
     },
     "lmarena_agent": {
@@ -19656,7 +19656,7 @@
      "score": 1754.3569497236663,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "xhigh"
     },
     "lmarena_agent": {
@@ -19698,7 +19698,7 @@
      "score": 1585.2455470188793,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "high"
     },
     "lmarena_agent": {
@@ -19741,7 +19741,7 @@
      "score": 1651.6586654869952,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 13,
+     "trend": 14,
      "variant": "max"
     },
     "lmarena_agent": {
@@ -19825,7 +19825,7 @@
      "score": 1533.4844976637482,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "xhigh"
     },
     "lmarena_agent": {
@@ -19867,7 +19867,7 @@
      "score": 1446.67321629662,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "preview"
     },
     "lmarena_agent": {
@@ -19909,7 +19909,7 @@
      "score": 1516.1938458449235,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -19951,7 +19951,7 @@
      "score": 1608.1213174657005,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "max"
     },
     "lmarena_agent": {
@@ -19995,7 +19995,7 @@
      "score": 1769.3537238167798,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 11,
+     "trend": 12,
      "variant": "xhigh"
     },
     "lmarena_agent": {
@@ -20041,7 +20041,7 @@
      "score": 1520.9032165667543,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 54,
+     "trend": 55,
      "variant": null
     },
     "lmarena_agent": {
@@ -20127,7 +20127,7 @@
      "score": 1540.2694868920867,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "high"
     },
     "lmarena_agent": {
@@ -20169,7 +20169,7 @@
      "score": 1615.46122008946,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -20209,7 +20209,7 @@
      "score": 1590.741437944786,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -20251,7 +20251,7 @@
      "score": 1765.8183743668142,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "max"
     },
     "lmarena_agent": {
@@ -20375,7 +20375,7 @@
      "score": 1589.1024086567859,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -2,
+     "trend": 0,
      "variant": "xhigh"
     },
     "lmarena_agent": {
@@ -20418,7 +20418,7 @@
      "score": 1618.5110608515242,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "high"
     },
     "lmarena_agent": {
@@ -20501,7 +20501,7 @@
      "score": 1262.9233689757912,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -20541,7 +20541,7 @@
      "score": 1574.4524917401095,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -20583,7 +20583,7 @@
      "score": 1408.6394826313222,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "nvfp4"
     },
     "lmarena_agent": {
@@ -20625,7 +20625,7 @@
      "score": 1778.390466066355,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "max"
     },
     "lmarena_agent": {
@@ -20667,7 +20667,7 @@
      "score": 1593.2769661090363,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "high"
     },
     "lmarena_agent": {
@@ -20709,7 +20709,7 @@
      "score": 1673.9465284187656,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "max"
     },
     "lmarena_agent": {
@@ -20753,7 +20753,7 @@
      "score": 1580.71051001439,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -2,
+     "trend": 0,
      "variant": "max"
     },
     "lmarena_agent": {
@@ -20793,7 +20793,7 @@
      "score": 1370.0904702283065,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -20835,7 +20835,7 @@
      "score": 1606.6480502706954,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "max"
     },
     "lmarena_agent": {
@@ -20877,7 +20877,7 @@
      "score": 1721.6037453700628,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "max"
     }
    },
@@ -21416,7 +21416,7 @@
      "score": 1546.870585951076,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 4,
+     "trend": 5,
      "variant": "high"
     }
    },
@@ -21485,7 +21485,7 @@
      "score": 1499.6181374909374,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 22,
+     "trend": 23,
      "variant": "high"
     }
    },
@@ -21511,7 +21511,7 @@
      "score": 1693.2892769946175,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -2,
+     "trend": 0,
      "variant": "max"
     },
     "lmarena_agent": {
@@ -21553,7 +21553,7 @@
      "score": 1537.8881408350271,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "high"
     }
    },
@@ -21585,7 +21585,7 @@
      "score": 1441.5769174044797,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -21617,7 +21617,7 @@
      "score": 1541.332393302079,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -21652,7 +21652,7 @@
      "score": 1512.6090215260442,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 16,
+     "trend": 17,
      "variant": null
     }
    },
@@ -21678,7 +21678,7 @@
      "score": 1655.6934350752758,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "max"
     },
     "lmarena_agent": {
@@ -21720,7 +21720,7 @@
      "score": 1440.4189869851825,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 23,
+     "trend": 24,
      "variant": null
     }
    },
@@ -21752,7 +21752,7 @@
      "score": 1479.2134368796171,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -21784,7 +21784,7 @@
      "score": 1508.9088556514519,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -21818,7 +21818,7 @@
      "score": 1555.714041601217,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 5,
+     "trend": 6,
      "variant": "high"
     }
    },
@@ -21850,7 +21850,7 @@
      "score": 1522.300129290294,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -21874,7 +21874,7 @@
      "score": 1612.9819816745082,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -21914,7 +21914,7 @@
      "score": 1508.6589597602338,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -21981,7 +21981,7 @@
      "score": 1581.8815348185913,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 42,
+     "trend": 43,
      "variant": "high, 20260813"
     }
    },
@@ -22016,7 +22016,7 @@
      "score": 1376.6474697749672,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "reasoning, 0309 / beta"
     }
    },
@@ -22048,7 +22048,7 @@
      "score": 1468.8238593601877,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22080,7 +22080,7 @@
      "score": 1494.4618547504379,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22112,7 +22112,7 @@
      "score": 1552.7065103381397,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22146,7 +22146,7 @@
      "score": 1481.6794811355721,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "preview / max"
     }
    },
@@ -22178,7 +22178,7 @@
      "score": 1435.0131358999715,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22202,7 +22202,7 @@
      "score": 1563.5699297229633,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -22245,7 +22245,7 @@
      "score": 1436.470815020949,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 11,
+     "trend": 12,
      "variant": "thinking"
     }
    },
@@ -22277,7 +22277,7 @@
      "score": 1370.7973005244382,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22312,7 +22312,7 @@
      "score": 1397.6616566887,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 35,
+     "trend": 36,
      "variant": "medium"
     }
    },
@@ -22344,7 +22344,7 @@
      "score": 1341.8368314251081,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22376,7 +22376,7 @@
      "score": 1384.9791918001074,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22411,7 +22411,7 @@
      "score": 1419.254647280332,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 31,
+     "trend": 32,
      "variant": null
     }
    },
@@ -22443,7 +22443,7 @@
      "score": 1400.2622577554323,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22477,7 +22477,7 @@
      "score": 1216.5529202953562,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "thinking"
     }
    },
@@ -22509,7 +22509,7 @@
      "score": 1462.3143139101953,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22541,7 +22541,7 @@
      "score": 1434.601652119016,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22573,7 +22573,7 @@
      "score": 1435.8894648050941,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22605,7 +22605,7 @@
      "score": 1356.9302120888228,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22637,7 +22637,7 @@
      "score": 1393.593248005599,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22672,7 +22672,7 @@
      "score": 1581.8621434009497,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 53,
+     "trend": 54,
      "variant": "high"
     }
    },
@@ -22704,7 +22704,7 @@
      "score": 1233.9264909622602,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22736,7 +22736,7 @@
      "score": 1438.2812138331442,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22772,7 +22772,7 @@
      "score": 1362.648237830414,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 19,
+     "trend": 20,
      "variant": "thinking"
     }
    },
@@ -22804,7 +22804,7 @@
      "score": 1390.9468452128144,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22836,7 +22836,7 @@
      "score": 1360.5810394525397,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22870,7 +22870,7 @@
      "score": 1256.2447904116307,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "preview"
     }
    },
@@ -22902,7 +22902,7 @@
      "score": 1322.2891825118768,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -22937,7 +22937,7 @@
      "score": 1332.6073306813355,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": 5,
+     "trend": 6,
      "variant": "non-thinking"
     }
    },
@@ -22969,7 +22969,7 @@
      "score": 1357.9067179572905,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -2,
+     "trend": 0,
      "variant": null
     }
    },
@@ -23003,7 +23003,7 @@
      "score": 1241.5467854351857,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "reasoning"
     }
    },
@@ -23038,7 +23038,7 @@
      "score": 1158.1890968913267,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "reasoning"
     }
    },
@@ -23102,7 +23102,7 @@
      "score": 1242.7379224887484,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -23134,7 +23134,7 @@
      "score": 1357.4725442614806,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -23166,7 +23166,7 @@
      "score": 1330.1381451568514,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -23198,7 +23198,7 @@
      "score": 1252.7499674738424,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -23232,7 +23232,7 @@
      "score": 1384.1165730601256,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "preview"
     }
    },
@@ -23264,7 +23264,7 @@
      "score": 1351.8411727563023,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -23296,7 +23296,7 @@
      "score": 1386.305604586115,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -23330,7 +23330,7 @@
      "score": 1274.5987578200493,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "instruct"
     }
    },
@@ -23362,7 +23362,7 @@
      "score": 1169.0782497863597,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -23394,7 +23394,7 @@
      "score": 1298.9184203441446,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -23426,7 +23426,7 @@
      "score": 1192.2769699009937,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     }
    },
@@ -23458,7 +23458,7 @@
      "score": 1486.3009877676277,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -23498,7 +23498,7 @@
      "score": 1414.6353802786393,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -23538,7 +23538,7 @@
      "score": 1438.4651697232216,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -23578,7 +23578,7 @@
      "score": 1407.5885373451304,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -23618,7 +23618,7 @@
      "score": 1639.5018840475293,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -23658,7 +23658,7 @@
      "score": 1561.2901432755543,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_agent": {
@@ -23701,7 +23701,7 @@
      "score": 1236.8281925982694,
      "metric": "Arena Score",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "thinking"
     }
    },
