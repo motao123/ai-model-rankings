@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T04:44:29Z",
- "date": "2026-12-31",
+ "generated_at": "2027-01-01T04:59:33Z",
+ "date": "2027-01-01",
  "disclaimer": "本站为第三方数据聚合展示，所有分数与排名均来自 LMArena / Artificial Analysis / SuperCLUE / LiveCodeBench / Hugging Face 等原始榜单，本站不修改任何分数，也不自行计算跨榜综合总分。各榜单评测口径不同，分数不可直接横向比较，跨榜对比仅用于观察同一模型在不同方法论下的相对表现。",
  "boards": {
   "lmarena_text": {
@@ -11,9 +11,9 @@
    "source_url": "https://lmarena.ai/leaderboard",
    "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC-BY-4.0",
-   "fetched_at": "2026-12-31T04:44:21Z",
+   "fetched_at": "2027-01-01T04:59:26Z",
    "publish_date": "2026-12-28",
-   "compared_with": "2026-12-30",
+   "compared_with": "2026-12-31",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -9651,9 +9651,9 @@
    "source_url": "https://artificialanalysis.ai/text/intelligence-index",
    "dataset_url": "https://artificialanalysis.ai/",
    "license": "© Artificial Analysis，本站仅聚合展示",
-   "fetched_at": "2026-12-31T04:44:19Z",
-   "publish_date": "2026-12-31",
-   "compared_with": "2026-12-30",
+   "fetched_at": "2027-01-01T04:59:22Z",
+   "publish_date": "2027-01-01",
+   "compared_with": "2026-12-31",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -9728,12 +9728,32 @@
      "tie_size": 1
     },
     {
+     "model": "Grok 5",
+     "slug": "grok-5",
+     "label": "Grok 5 (max)",
+     "score": 59.64,
+     "price": 6.96549590062412,
+     "rank": 4,
+     "id": "grok-5",
+     "display_name": "Grok 5",
+     "vendor": "xAI",
+     "vendor_raw": null,
+     "region": "us",
+     "open": false,
+     "variant": null,
+     "registered": true,
+     "trend": 0,
+     "is_new": true,
+     "tie_rank": 4,
+     "tie_size": 1
+    },
+    {
      "model": "Gemini 4 Neon",
      "slug": "gemini-4-neon",
      "label": "Gemini 4 Neon (xhigh)",
      "score": 59.39,
      "price": 10.790864736849727,
-     "rank": 4,
+     "rank": 5,
      "id": "gemini4neon",
      "display_name": "Gemini 4 Neon",
      "vendor": "Google DeepMind",
@@ -9742,9 +9762,9 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": 0,
+     "trend": -1,
      "is_new": false,
-     "tie_rank": 4,
+     "tie_rank": 5,
      "tie_size": 1
     },
     {
@@ -9753,7 +9773,7 @@
      "label": "GPT-6.2 Sol (max)",
      "score": 53.81,
      "price": 1.142096342383229,
-     "rank": 5,
+     "rank": 6,
      "id": "gpt62sol",
      "display_name": "GPT-6.2 Sol",
      "vendor": "OpenAI",
@@ -9762,9 +9782,9 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": 0,
+     "trend": -1,
      "is_new": false,
-     "tie_rank": 5,
+     "tie_rank": 6,
      "tie_size": 1
     },
     {
@@ -9773,7 +9793,7 @@
      "label": "Muse Wonder Full (max)",
      "score": 46.49,
      "price": null,
-     "rank": 6,
+     "rank": 7,
      "id": "musewonderfull",
      "display_name": "Muse Wonder Full",
      "vendor": "Meta",
@@ -9782,9 +9802,9 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": 0,
+     "trend": -1,
      "is_new": false,
-     "tie_rank": 6,
+     "tie_rank": 7,
      "tie_size": 1
     },
     {
@@ -9793,7 +9813,7 @@
      "label": "Kimi K3.1 Pro (max)",
      "score": 43.16,
      "price": 4.552916161504331,
-     "rank": 7,
+     "rank": 8,
      "id": "kimi-k3",
      "display_name": "Kimi K3",
      "vendor": "月之暗面",
@@ -9802,9 +9822,9 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": 0,
+     "trend": -1,
      "is_new": false,
-     "tie_rank": 7,
+     "tie_rank": 8,
      "tie_size": 1
     },
     {
@@ -9813,7 +9833,7 @@
      "label": "DeepSeek V4.1 Flash 1214 (max)",
      "score": 39.57,
      "price": 1.1724037547535622,
-     "rank": 8,
+     "rank": 9,
      "id": "deepseek-v4.1-flash",
      "display_name": "DeepSeek V4.1-Flash",
      "vendor": "深度求索",
@@ -9822,9 +9842,9 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": 0,
+     "trend": -1,
      "is_new": false,
-     "tie_rank": 8,
+     "tie_rank": 9,
      "tie_size": 1
     },
     {
@@ -9833,7 +9853,7 @@
      "label": "Qwen4 Max",
      "score": 39.44,
      "price": 2.38276618713273,
-     "rank": 9,
+     "rank": 10,
      "id": "qwen4",
      "display_name": "Qwen4",
      "vendor": "阿里巴巴",
@@ -9842,9 +9862,9 @@
      "open": null,
      "variant": "max",
      "registered": false,
-     "trend": 0,
+     "trend": -1,
      "is_new": false,
-     "tie_rank": 9,
+     "tie_rank": 10,
      "tie_size": 1
     },
     {
@@ -9853,7 +9873,7 @@
      "label": "Mistral 5 Flash (max)",
      "score": 36.74,
      "price": 0.9659074401496406,
-     "rank": 10,
+     "rank": 11,
      "id": "mistral5flash",
      "display_name": "Mistral 5 Flash",
      "vendor": "Mistral AI",
@@ -9862,9 +9882,9 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": 0,
+     "trend": -1,
      "is_new": false,
-     "tie_rank": 10,
+     "tie_rank": 11,
      "tie_size": 1
     },
     {
@@ -9873,7 +9893,7 @@
      "label": "Amazon Ergo",
      "score": 35.07,
      "price": 2.1539456936012806,
-     "rank": 11,
+     "rank": 12,
      "id": "amazonergo",
      "display_name": "Amazon Ergo",
      "vendor": "未标注",
@@ -9882,27 +9902,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": 0,
-     "is_new": false,
-     "tie_rank": 11,
-     "tie_size": 1
-    },
-    {
-     "model": "Grok 4.7",
-     "slug": "grok-4-7",
-     "label": "Grok 4.7 (xhigh)",
-     "score": 34.39,
-     "price": 14.481636274606574,
-     "rank": 12,
-     "id": "grok-4.7",
-     "display_name": "Grok 4.7",
-     "vendor": "xAI",
-     "vendor_raw": null,
-     "region": "us",
-     "open": false,
-     "variant": null,
-     "registered": true,
-     "trend": 0,
+     "trend": -1,
      "is_new": false,
      "tie_rank": 12,
      "tie_size": 1
@@ -10321,9 +10321,9 @@
    "source_url": "https://lmarena.ai/leaderboard",
    "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC-BY-4.0",
-   "fetched_at": "2026-12-31T04:44:22Z",
+   "fetched_at": "2027-01-01T04:59:27Z",
    "publish_date": "2026-12-29",
-   "compared_with": "2026-12-30",
+   "compared_with": "2026-12-31",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -14307,9 +14307,9 @@
    "source_url": "https://lmarena.ai/leaderboard",
    "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC-BY-4.0",
-   "fetched_at": "2026-12-31T04:44:22Z",
+   "fetched_at": "2027-01-01T04:59:27Z",
    "publish_date": "2026-12-28",
-   "compared_with": "2026-12-30",
+   "compared_with": "2026-12-31",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -16695,9 +16695,9 @@
    "source_url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
    "dataset_url": "https://huggingface.co/datasets/open-llm-leaderboard/contents",
    "license": "归档数据（榜单已于 2025-03 退役）",
-   "fetched_at": "2026-12-31T04:44:29Z",
+   "fetched_at": "2027-01-01T04:59:33Z",
    "publish_date": "2025-03",
-   "compared_with": "2026-12-30",
+   "compared_with": "2026-12-31",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -18355,11 +18355,11 @@
      "variant": "max"
     },
     "aa_intelligence": {
-     "rank": 7,
+     "rank": 8,
      "score": 43.16,
      "metric": "Intelligence Index",
      "is_new": false,
-     "trend": 0,
+     "trend": -1,
      "variant": null
     },
     "superclue": {
@@ -18394,64 +18394,6 @@
    "reference_only": false
   },
   {
-   "id": "grok-4.7",
-   "display_name": "Grok 4.7",
-   "vendor": "xAI",
-   "region": "us",
-   "open": false,
-   "registered": true,
-   "variants": [
-    "xhigh"
-   ],
-   "appearances": {
-    "lmarena_text": {
-     "rank": 170,
-     "score": 1400.7210496554621,
-     "metric": "Arena Score",
-     "is_new": false,
-     "trend": 0,
-     "variant": "xhigh"
-    },
-    "aa_intelligence": {
-     "rank": 12,
-     "score": 34.39,
-     "metric": "Intelligence Index",
-     "is_new": false,
-     "trend": 0,
-     "variant": null
-    },
-    "superclue": {
-     "rank": 8,
-     "score": 49.66,
-     "metric": "综合得分",
-     "is_new": false,
-     "trend": 0,
-     "variant": null
-    },
-    "lmarena_webdev": {
-     "rank": 40,
-     "score": 1641.1573291439677,
-     "metric": "Arena Score",
-     "is_new": false,
-     "trend": 0,
-     "variant": "xhigh"
-    },
-    "lmarena_agent": {
-     "rank": 41,
-     "score": 0.004805533069402917,
-     "metric": "IPS Score",
-     "is_new": false,
-     "trend": 0,
-     "variant": "xhigh"
-    }
-   },
-   "group_count": 3,
-   "appearance_count": 5,
-   "has_stale": false,
-   "confidence": "verified",
-   "reference_only": false
-  },
-  {
    "id": "deepseek-v4.1-flash",
    "display_name": "DeepSeek V4.1-Flash",
    "vendor": "深度求索",
@@ -18463,11 +18405,11 @@
    ],
    "appearances": {
     "aa_intelligence": {
-     "rank": 8,
+     "rank": 9,
      "score": 39.57,
      "metric": "Intelligence Index",
      "is_new": false,
-     "trend": 0,
+     "trend": -1,
      "variant": null
     },
     "superclue": {
@@ -18514,11 +18456,11 @@
    ],
    "appearances": {
     "aa_intelligence": {
-     "rank": 9,
+     "rank": 10,
      "score": 39.44,
      "metric": "Intelligence Index",
      "is_new": false,
-     "trend": 0,
+     "trend": -1,
      "variant": "max"
     },
     "superclue": {
@@ -18673,11 +18615,11 @@
      "variant": "xhigh"
     },
     "aa_intelligence": {
-     "rank": 4,
+     "rank": 5,
      "score": 59.39,
      "metric": "Intelligence Index",
      "is_new": false,
-     "trend": 0,
+     "trend": -1,
      "variant": null
     },
     "lmarena_webdev": {
@@ -19218,11 +19160,11 @@
      "variant": "max"
     },
     "aa_intelligence": {
-     "rank": 5,
+     "rank": 6,
      "score": 53.81,
      "metric": "Intelligence Index",
      "is_new": false,
-     "trend": 0,
+     "trend": -1,
      "variant": null
     },
     "lmarena_webdev": {
@@ -19268,11 +19210,11 @@
      "variant": "max"
     },
     "aa_intelligence": {
-     "rank": 10,
+     "rank": 11,
      "score": 36.74,
      "metric": "Intelligence Index",
      "is_new": false,
-     "trend": 0,
+     "trend": -1,
      "variant": null
     },
     "lmarena_webdev": {
@@ -19290,6 +19232,56 @@
      "is_new": false,
      "trend": 0,
      "variant": "max"
+    }
+   },
+   "group_count": 2,
+   "appearance_count": 4,
+   "has_stale": false,
+   "confidence": "verified",
+   "reference_only": false
+  },
+  {
+   "id": "grok-4.7",
+   "display_name": "Grok 4.7",
+   "vendor": "xAI",
+   "region": "us",
+   "open": false,
+   "registered": true,
+   "variants": [
+    "xhigh"
+   ],
+   "appearances": {
+    "lmarena_text": {
+     "rank": 170,
+     "score": 1400.7210496554621,
+     "metric": "Arena Score",
+     "is_new": false,
+     "trend": 0,
+     "variant": "xhigh"
+    },
+    "superclue": {
+     "rank": 8,
+     "score": 49.66,
+     "metric": "综合得分",
+     "is_new": false,
+     "trend": 0,
+     "variant": null
+    },
+    "lmarena_webdev": {
+     "rank": 40,
+     "score": 1641.1573291439677,
+     "metric": "Arena Score",
+     "is_new": false,
+     "trend": 0,
+     "variant": "xhigh"
+    },
+    "lmarena_agent": {
+     "rank": 41,
+     "score": 0.004805533069402917,
+     "metric": "IPS Score",
+     "is_new": false,
+     "trend": 0,
+     "variant": "xhigh"
     }
    },
    "group_count": 2,
@@ -20865,11 +20857,11 @@
    ],
    "appearances": {
     "aa_intelligence": {
-     "rank": 6,
+     "rank": 7,
      "score": 46.49,
      "metric": "Intelligence Index",
      "is_new": false,
-     "trend": 0,
+     "trend": -1,
      "variant": null
     },
     "lmarena_webdev": {
@@ -23713,9 +23705,9 @@
   }
  ],
  "cross_meta": {
-  "total_models": 439,
+  "total_models": 440,
   "multi_board": 141,
-  "single_board": 298,
+  "single_board": 299,
   "min_boards": 2,
   "boards": [
    "lmarena_text",
@@ -23891,7 +23883,7 @@
     "region": "fr",
     "open": null,
     "score": null,
-    "rank": 10,
+    "rank": 11,
     "tie_rank": null,
     "tie_size": 1,
     "metric": "USD per 1M blended tokens",
