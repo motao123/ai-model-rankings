@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T04:59:33Z",
- "date": "2027-01-01",
+ "generated_at": "2027-01-02T04:32:56Z",
+ "date": "2027-01-02",
  "disclaimer": "本站为第三方数据聚合展示，所有分数与排名均来自 LMArena / Artificial Analysis / SuperCLUE / LiveCodeBench / Hugging Face 等原始榜单，本站不修改任何分数，也不自行计算跨榜综合总分。各榜单评测口径不同，分数不可直接横向比较，跨榜对比仅用于观察同一模型在不同方法论下的相对表现。",
  "boards": {
   "lmarena_text": {
@@ -11,9 +11,9 @@
    "source_url": "https://lmarena.ai/leaderboard",
    "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC-BY-4.0",
-   "fetched_at": "2027-01-01T04:59:26Z",
+   "fetched_at": "2027-01-02T04:32:49Z",
    "publish_date": "2026-12-28",
-   "compared_with": "2026-12-31",
+   "compared_with": "2027-01-01",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -9651,9 +9651,9 @@
    "source_url": "https://artificialanalysis.ai/text/intelligence-index",
    "dataset_url": "https://artificialanalysis.ai/",
    "license": "© Artificial Analysis，本站仅聚合展示",
-   "fetched_at": "2027-01-01T04:59:22Z",
-   "publish_date": "2027-01-01",
-   "compared_with": "2026-12-31",
+   "fetched_at": "2027-01-02T04:32:47Z",
+   "publish_date": "2027-01-02",
+   "compared_with": "2027-01-01",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -9743,7 +9743,7 @@
      "variant": null,
      "registered": true,
      "trend": 0,
-     "is_new": true,
+     "is_new": false,
      "tie_rank": 4,
      "tie_size": 1
     },
@@ -9762,7 +9762,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 5,
      "tie_size": 1
@@ -9782,7 +9782,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 6,
      "tie_size": 1
@@ -9802,7 +9802,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 7,
      "tie_size": 1
@@ -9822,7 +9822,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 8,
      "tie_size": 1
@@ -9842,7 +9842,7 @@
      "open": true,
      "variant": null,
      "registered": true,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 9,
      "tie_size": 1
@@ -9862,7 +9862,7 @@
      "open": null,
      "variant": "max",
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 10,
      "tie_size": 1
@@ -9882,7 +9882,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 11,
      "tie_size": 1
@@ -9902,7 +9902,7 @@
      "open": null,
      "variant": null,
      "registered": false,
-     "trend": -1,
+     "trend": 0,
      "is_new": false,
      "tie_rank": 12,
      "tie_size": 1
@@ -10321,9 +10321,9 @@
    "source_url": "https://lmarena.ai/leaderboard",
    "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC-BY-4.0",
-   "fetched_at": "2027-01-01T04:59:27Z",
+   "fetched_at": "2027-01-02T04:32:50Z",
    "publish_date": "2026-12-29",
-   "compared_with": "2026-12-31",
+   "compared_with": "2027-01-01",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -14307,9 +14307,9 @@
    "source_url": "https://lmarena.ai/leaderboard",
    "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC-BY-4.0",
-   "fetched_at": "2027-01-01T04:59:27Z",
+   "fetched_at": "2027-01-02T04:32:50Z",
    "publish_date": "2026-12-28",
-   "compared_with": "2026-12-31",
+   "compared_with": "2027-01-01",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -16695,9 +16695,9 @@
    "source_url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
    "dataset_url": "https://huggingface.co/datasets/open-llm-leaderboard/contents",
    "license": "归档数据（榜单已于 2025-03 退役）",
-   "fetched_at": "2027-01-01T04:59:33Z",
+   "fetched_at": "2027-01-02T04:32:56Z",
    "publish_date": "2025-03",
-   "compared_with": "2026-12-31",
+   "compared_with": "2027-01-01",
    "stale": false,
    "stale_from": null,
    "stale_days": 0,
@@ -18359,7 +18359,7 @@
      "score": 43.16,
      "metric": "Intelligence Index",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "superclue": {
@@ -18409,7 +18409,7 @@
      "score": 39.57,
      "metric": "Intelligence Index",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "superclue": {
@@ -18460,7 +18460,7 @@
      "score": 39.44,
      "metric": "Intelligence Index",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": "max"
     },
     "superclue": {
@@ -18619,7 +18619,7 @@
      "score": 59.39,
      "metric": "Intelligence Index",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_webdev": {
@@ -19164,7 +19164,7 @@
      "score": 53.81,
      "metric": "Intelligence Index",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_webdev": {
@@ -19214,7 +19214,7 @@
      "score": 36.74,
      "metric": "Intelligence Index",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_webdev": {
@@ -20861,7 +20861,7 @@
      "score": 46.49,
      "metric": "Intelligence Index",
      "is_new": false,
-     "trend": -1,
+     "trend": 0,
      "variant": null
     },
     "lmarena_webdev": {
